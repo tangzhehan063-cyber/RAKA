@@ -2,6 +2,8 @@
 
 Menggantikan "Pukulan ke-99" sebagai aturan wajib (kerangka lama tetap boleh sebagai salah satu opsi, `brand/kerangka-cerita.md`).
 
+> **Usulan 30 Nov 2026 (menunggu ACC user):** naskah DIALOG + NARATOR (tokoh bersuara sendiri, narator bisa menghentikan waktu dan dibantah tokoh). Aturan, tiga bentuk, dan contoh: `brand/formula-dialog.md`. VO multi-suara: `tools/dialog_tts.py`.
+
 ## Kerangka longgar
 HOOK → pengalaman yang relate / eskalasi → REVEAL / penjelasan → PAYOFF. Ini bukan aturan. Pilihan bentuk: cold open, kontradiksi, cerita, pertanyaan, misteri visual, eksperimen, fakta tak terduga, observasi langsung, demonstrasi, perbandingan.
 
