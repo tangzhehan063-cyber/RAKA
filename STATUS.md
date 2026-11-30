@@ -3,6 +3,7 @@
 ## Video "Bayar Rata" (30 Nov 2026), formula DIALOG pertama, SEDANG BERJALAN
 - G1 topik: Bayar Rata (pilar 4; ide lain di `ide/2026-11-30.json`). G2 angle "Semua mikir sama". G3 naskah draf 1 di-ACC apa adanya (`naskah/bayar-rata.md`, VO `naskah/bayar-rata-dialog.md`, 149 kata, lint 0/0). G4: user pilih **Gemini, tunggu kuota** (Charon/Puck/Leda).
 - Riset: Gneezy, Haruvy & Yafe 2004 (Economic Journal; angka 37/51/82 syikal via sekunder, tidak diucapkan) + Yaniv 2017 (JBDM, abstrak). PDF dan semua situs fetch diblokir; riset dari hasil pencarian.
+- Storyboard draf 1 dibuat sambil menunggu kuota (permintaan user): `naskah/bayar-rata-storyboard.md`, 22 shot ±64 dtk (waktu perkiraan dari jumlah kata), set kafe baru, narator = kotak narasi komik, waktu beku = desaturasi kecuali Raka, opening overhead meja, ending tilt kembali ke overhead (loop). Draf shots.tsv di dalamnya sudah lolos `shots_tsv.py`.
 - BERIKUTNYA: kuota harian Gemini habis 30 Nov 02:40 UTC (demo berhenti di 13/20 baris). Pengingat terjadwal 30 Nov 08:05 UTC untuk membuat VO dengan `tools/dialog_tts.py`, lalu storyboard (STEP 10). Opening: overhead meja, tangan-tangan memegang menu.
 
 ## Usulan formula naskah DIALOG + NARATOR (30 Nov 2026, dipakai user untuk video Bayar Rata)
