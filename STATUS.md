@@ -1,5 +1,18 @@
 # STATUS (baca ini dulu, lalu ikuti `WORKFLOW.md`)
 
+## Video "Bayar Rata" (30 Nov 2026), formula DIALOG pertama, SEDANG BERJALAN
+- G1 topik: Bayar Rata (pilar 4; ide lain di `ide/2026-11-30.json`). G2 angle "Semua mikir sama". G3 naskah draf 1 di-ACC apa adanya (`naskah/bayar-rata.md`, VO `naskah/bayar-rata-dialog.md`, 149 kata, lint 0/0). G4: user pilih **Gemini, tunggu kuota** (Charon/Puck/Leda).
+- Riset: Gneezy, Haruvy & Yafe 2004 (Economic Journal; angka 37/51/82 syikal via sekunder, tidak diucapkan) + Yaniv 2017 (JBDM, abstrak). PDF dan semua situs fetch diblokir; riset dari hasil pencarian.
+- Storyboard draf 1 dibuat sambil menunggu kuota (permintaan user): `naskah/bayar-rata-storyboard.md`, 22 shot ±64 dtk (waktu perkiraan dari jumlah kata), set kafe baru, narator = kotak narasi komik, waktu beku = desaturasi kecuali Raka, opening overhead meja, ending tilt kembali ke overhead (loop). Draf shots.tsv di dalamnya sudah lolos `shots_tsv.py`.
+- Kode adegan draf 1 SELESAI dengan VO hening sementara (permintaan user): proyek `studio/projects/bayar-rata-shorts/`, `scenes/shots/01_bayar.js` (22 shot), batas shot dari kata pemicu (`story/buat_shots.py`, otomatis ikut VO baru), mulut tokoh bergerak sesuai `config.dialog` (`tools/dialog_timeline.py`). Waktu beku pakai composite `saturation` lalu Raka digambar ulang (clip di atas meja). cek-sutradara 0 GAGAL. Palet dipilih user: `komik`. Pelajaran: meja harus menutup dari pinggul (FEET-100*s) sampai lantai; zoom adegan meja berporos di lantai (y 1290) agar meja tidak masuk pita caption.
+- Saat VO jadi: `dialog_tts.py` → `produksi.sh init` ulang TIDAK perlu; salin voiceover.wav ke input/, perbarui duration di config, `produksi.sh timeline bayar-rata <vo>/words.json`, `dialog_timeline.py ... --vo <vo>`, `buat_shots.py`, lalu stills/sheet.
+- BERIKUTNYA: kuota harian Gemini habis 30 Nov 02:40 UTC (demo berhenti di 13/20 baris). Pengingat terjadwal 30 Nov 08:05 UTC untuk membuat VO dengan `tools/dialog_tts.py`, lalu storyboard (STEP 10). Opening: overhead meja, tangan-tangan memegang menu.
+
+## Usulan formula naskah DIALOG + NARATOR (30 Nov 2026, dipakai user untuk video Bayar Rata)
+- Permintaan user: beberapa video terakhir flop; naskah dibuat seolah ada dialog dan narator, jangan hanya narator.
+- Dibuat: `brand/formula-dialog.md` (narator yang bisa menghentikan waktu dan dibantah tokoh; maks. 3 suara; tokoh ≥55% waktu bicara; kalimat pertama dan terakhir milik tokoh; tiga bentuk dirotasi), contoh `naskah/contoh-dialog-disuruh-males.md` (cerita #23 ditulis ulang, fakta sama), alat `tools/dialog_tts.py` (Gemini per baris per suara, cache per baris, words.json + speakers.json untuk `captionSpeakers`).
+- Catatan: data #17-#23 belum ada di `analitik/video.csv`; video dialog pertama sebaiknya hanya mengubah naskah/suara (gaya komik + ±60 dtk tetap). Kuota Gemini gratis per menit kecil: alat menunggu 65 dtk saat 429.
+
 ## Merge reengineering (28 Nov 2026, izin user)
 - Cabang `claude/trusting-heisenberg-tf11zf` (strategi v2, 7 skill, WORKFLOW 18 langkah + 5 gerbang, tools skor-ide/cek-naskah/qc-teknis/analitik) DIGABUNG. `CLAUDE.md` versi ringkas dari cabang itu dipakai; aturan lama ada di `brand/aturan-operasional.md`; aturan user sesudahnya (opening berganti, cover adegan, TANPA NOMOR EPISODE) ditambahkan di akhir `CLAUDE.md`.
 - **Aturan baru user 28 Nov: tanpa nomor episode** di video, cover, judul, caption (cover Disuruh Jadi Males sudah dirender ulang tanpa badge, margin dirapikan ke tengah).

@@ -1,0 +1,898 @@
+{
+"words": [
+{
+"word": "Bagi",
+"start": 0.0,
+"end": 0.303,
+"speaker": "DINDA"
+},
+{
+"word": "rata",
+"start": 0.33,
+"end": 0.633,
+"speaker": "DINDA"
+},
+{
+"word": "aja",
+"start": 0.659,
+"end": 0.887,
+"speaker": "DINDA"
+},
+{
+"word": "ya,",
+"start": 0.907,
+"end": 1.134,
+"speaker": "DINDA"
+},
+{
+"word": "biar",
+"start": 1.154,
+"end": 1.457,
+"speaker": "DINDA"
+},
+{
+"word": "gampang!",
+"start": 1.484,
+"end": 2.09,
+"speaker": "DINDA"
+},
+{
+"word": "Oke.",
+"start": 2.263,
+"end": 2.583,
+"speaker": "RAKA"
+},
+{
+"word": "Aku",
+"start": 2.611,
+"end": 2.85,
+"speaker": "RAKA"
+},
+{
+"word": "nasi",
+"start": 2.871,
+"end": 3.191,
+"speaker": "RAKA"
+},
+{
+"word": "goreng",
+"start": 3.219,
+"end": 3.699,
+"speaker": "RAKA"
+},
+{
+"word": "aja.",
+"start": 3.741,
+"end": 4.06,
+"speaker": "RAKA"
+},
+{
+"word": "Mas,",
+"start": 4.208,
+"end": 4.491,
+"speaker": "DINDA"
+},
+{
+"word": "saya",
+"start": 4.516,
+"end": 4.799,
+"speaker": "DINDA"
+},
+{
+"word": "steak.",
+"start": 4.823,
+"end": 5.248,
+"speaker": "DINDA"
+},
+{
+"word": "Yang",
+"start": 5.285,
+"end": 5.568,
+"speaker": "DINDA"
+},
+{
+"word": "tiga",
+"start": 5.592,
+"end": 5.875,
+"speaker": "DINDA"
+},
+{
+"word": "ratus",
+"start": 5.9,
+"end": 6.253,
+"speaker": "DINDA"
+},
+{
+"word": "gram.",
+"start": 6.284,
+"end": 6.638,
+"speaker": "DINDA"
+},
+{
+"word": "Steak?",
+"start": 6.789,
+"end": 7.314,
+"speaker": "RAKA"
+},
+{
+"word": "Mas,",
+"start": 7.48,
+"end": 7.736,
+"speaker": "RAKA"
+},
+{
+"word": "nasi",
+"start": 7.759,
+"end": 8.015,
+"speaker": "RAKA"
+},
+{
+"word": "gorengnya",
+"start": 8.037,
+"end": 8.614,
+"speaker": "RAKA"
+},
+{
+"word": "ganti",
+"start": 8.664,
+"end": 8.984,
+"speaker": "RAKA"
+},
+{
+"word": "iga",
+"start": 9.012,
+"end": 9.204,
+"speaker": "RAKA"
+},
+{
+"word": "bakar",
+"start": 9.221,
+"end": 9.542,
+"speaker": "RAKA"
+},
+{
+"word": "deh.",
+"start": 9.569,
+"end": 9.826,
+"speaker": "RAKA"
+},
+{
+"word": "Sama",
+"start": 9.848,
+"end": 10.104,
+"speaker": "RAKA"
+},
+{
+"word": "jus",
+"start": 10.127,
+"end": 10.319,
+"speaker": "RAKA"
+},
+{
+"word": "alpukat.",
+"start": 10.336,
+"end": 10.848,
+"speaker": "RAKA"
+},
+{
+"word": "Tahan.",
+"start": 11.393,
+"end": 11.949,
+"speaker": "NARATOR"
+},
+{
+"word": "Eh?",
+"start": 12.497,
+"end": 12.716,
+"speaker": "RAKA"
+},
+{
+"word": "Kok",
+"start": 12.735,
+"end": 12.954,
+"speaker": "RAKA"
+},
+{
+"word": "semuanya",
+"start": 12.973,
+"end": 13.557,
+"speaker": "RAKA"
+},
+{
+"word": "diem?",
+"start": 13.608,
+"end": 13.973,
+"speaker": "RAKA"
+},
+{
+"word": "Coba",
+"start": 14.355,
+"end": 14.593,
+"speaker": "NARATOR"
+},
+{
+"word": "intip",
+"start": 14.614,
+"end": 14.911,
+"speaker": "NARATOR"
+},
+{
+"word": "isi",
+"start": 14.937,
+"end": 15.116,
+"speaker": "NARATOR"
+},
+{
+"word": "kepala",
+"start": 15.131,
+"end": 15.488,
+"speaker": "NARATOR"
+},
+{
+"word": "teman-temanmu.",
+"start": 15.519,
+"end": 16.352,
+"speaker": "NARATOR"
+},
+{
+"word": "Semuanya",
+"start": 16.775,
+"end": 17.222,
+"speaker": "RAKA"
+},
+{
+"word": "mikir...",
+"start": 17.261,
+"end": 17.709,
+"speaker": "RAKA"
+},
+{
+"word": "toh",
+"start": 17.748,
+"end": 17.916,
+"speaker": "RAKA"
+},
+{
+"word": "dibagi",
+"start": 17.931,
+"end": 18.267,
+"speaker": "RAKA"
+},
+{
+"word": "enam.",
+"start": 18.296,
+"end": 18.576,
+"speaker": "RAKA"
+},
+{
+"word": "Kamu",
+"start": 18.95,
+"end": 19.194,
+"speaker": "NARATOR"
+},
+{
+"word": "juga.",
+"start": 19.215,
+"end": 19.519,
+"speaker": "NARATOR"
+},
+{
+"word": "Iga",
+"start": 19.546,
+"end": 19.728,
+"speaker": "NARATOR"
+},
+{
+"word": "bakar",
+"start": 19.744,
+"end": 20.049,
+"speaker": "NARATOR"
+},
+{
+"word": "itu",
+"start": 20.075,
+"end": 20.258,
+"speaker": "NARATOR"
+},
+{
+"word": "cuma",
+"start": 20.274,
+"end": 20.518,
+"speaker": "NARATOR"
+},
+{
+"word": "kamu",
+"start": 20.539,
+"end": 20.782,
+"speaker": "NARATOR"
+},
+{
+"word": "bayar",
+"start": 20.804,
+"end": 21.108,
+"speaker": "NARATOR"
+},
+{
+"word": "seperenamnya.",
+"start": 21.134,
+"end": 21.926,
+"speaker": "NARATOR"
+},
+{
+"word": "Sisanya",
+"start": 21.995,
+"end": 22.421,
+"speaker": "NARATOR"
+},
+{
+"word": "ditanggung",
+"start": 22.458,
+"end": 23.067,
+"speaker": "NARATOR"
+},
+{
+"word": "mereka.",
+"start": 23.12,
+"end": 23.547,
+"speaker": "NARATOR"
+},
+{
+"word": "Lho,",
+"start": 23.934,
+"end": 24.226,
+"speaker": "RAKA"
+},
+{
+"word": "kan",
+"start": 24.251,
+"end": 24.47,
+"speaker": "RAKA"
+},
+{
+"word": "adil.",
+"start": 24.489,
+"end": 24.854,
+"speaker": "RAKA"
+},
+{
+"word": "Semua",
+"start": 24.886,
+"end": 25.251,
+"speaker": "RAKA"
+},
+{
+"word": "bayar",
+"start": 25.283,
+"end": 25.648,
+"speaker": "RAKA"
+},
+{
+"word": "sama!",
+"start": 25.68,
+"end": 26.045,
+"speaker": "RAKA"
+},
+{
+"word": "Tahun",
+"start": 26.427,
+"end": 26.765,
+"speaker": "NARATOR"
+},
+{
+"word": "dua",
+"start": 26.794,
+"end": 26.997,
+"speaker": "NARATOR"
+},
+{
+"word": "ribu",
+"start": 27.014,
+"end": 27.285,
+"speaker": "NARATOR"
+},
+{
+"word": "empat,",
+"start": 27.308,
+"end": 27.714,
+"speaker": "NARATOR"
+},
+{
+"word": "peneliti",
+"start": 27.749,
+"end": 28.29,
+"speaker": "NARATOR"
+},
+{
+"word": "ngajak",
+"start": 28.337,
+"end": 28.742,
+"speaker": "NARATOR"
+},
+{
+"word": "orang",
+"start": 28.778,
+"end": 29.116,
+"speaker": "NARATOR"
+},
+{
+"word": "makan",
+"start": 29.145,
+"end": 29.483,
+"speaker": "NARATOR"
+},
+{
+"word": "di",
+"start": 29.512,
+"end": 29.647,
+"speaker": "NARATOR"
+},
+{
+"word": "restoran",
+"start": 29.659,
+"end": 30.2,
+"speaker": "NARATOR"
+},
+{
+"word": "sungguhan",
+"start": 30.247,
+"end": 30.855,
+"speaker": "NARATOR"
+},
+{
+"word": "di",
+"start": 30.908,
+"end": 31.043,
+"speaker": "NARATOR"
+},
+{
+"word": "Israel.",
+"start": 31.055,
+"end": 31.528,
+"speaker": "NARATOR"
+},
+{
+"word": "Satu",
+"start": 31.569,
+"end": 31.84,
+"speaker": "NARATOR"
+},
+{
+"word": "meja",
+"start": 31.863,
+"end": 32.134,
+"speaker": "NARATOR"
+},
+{
+"word": "enam",
+"start": 32.157,
+"end": 32.427,
+"speaker": "NARATOR"
+},
+{
+"word": "orang.",
+"start": 32.451,
+"end": 32.857,
+"speaker": "NARATOR"
+},
+{
+"word": "Yang",
+"start": 33.012,
+"end": 33.225,
+"speaker": "NARATOR"
+},
+{
+"word": "bayar",
+"start": 33.243,
+"end": 33.51,
+"speaker": "NARATOR"
+},
+{
+"word": "sendiri-sendiri,",
+"start": 33.533,
+"end": 34.385,
+"speaker": "NARATOR"
+},
+{
+"word": "pesannya",
+"start": 34.459,
+"end": 34.886,
+"speaker": "NARATOR"
+},
+{
+"word": "paling",
+"start": 34.923,
+"end": 35.242,
+"speaker": "NARATOR"
+},
+{
+"word": "sedikit.",
+"start": 35.27,
+"end": 35.696,
+"speaker": "NARATOR"
+},
+{
+"word": "Yang",
+"start": 35.733,
+"end": 35.946,
+"speaker": "NARATOR"
+},
+{
+"word": "bagi",
+"start": 35.965,
+"end": 36.178,
+"speaker": "NARATOR"
+},
+{
+"word": "rata,",
+"start": 36.197,
+"end": 36.463,
+"speaker": "NARATOR"
+},
+{
+"word": "lebih",
+"start": 36.486,
+"end": 36.752,
+"speaker": "NARATOR"
+},
+{
+"word": "banyak.",
+"start": 36.776,
+"end": 37.149,
+"speaker": "NARATOR"
+},
+{
+"word": "Yang",
+"start": 37.181,
+"end": 37.394,
+"speaker": "NARATOR"
+},
+{
+"word": "ditraktir,",
+"start": 37.413,
+"end": 37.945,
+"speaker": "NARATOR"
+},
+{
+"word": "paling",
+"start": 37.992,
+"end": 38.311,
+"speaker": "NARATOR"
+},
+{
+"word": "banyak.",
+"start": 38.339,
+"end": 38.712,
+"speaker": "NARATOR"
+},
+{
+"word": "Berarti",
+"start": 39.094,
+"end": 39.587,
+"speaker": "RAKA"
+},
+{
+"word": "aku",
+"start": 39.63,
+"end": 39.841,
+"speaker": "RAKA"
+},
+{
+"word": "sama",
+"start": 39.86,
+"end": 40.141,
+"speaker": "RAKA"
+},
+{
+"word": "aja",
+"start": 40.166,
+"end": 40.377,
+"speaker": "RAKA"
+},
+{
+"word": "kayak",
+"start": 40.395,
+"end": 40.747,
+"speaker": "RAKA"
+},
+{
+"word": "Dinda.",
+"start": 40.778,
+"end": 41.201,
+"speaker": "RAKA"
+},
+{
+"word": "Lucunya,",
+"start": 41.587,
+"end": 42.052,
+"speaker": "NARATOR"
+},
+{
+"word": "kebanyakan",
+"start": 42.092,
+"end": 42.673,
+"speaker": "NARATOR"
+},
+{
+"word": "dari",
+"start": 42.723,
+"end": 42.956,
+"speaker": "NARATOR"
+},
+{
+"word": "mereka",
+"start": 42.976,
+"end": 43.324,
+"speaker": "NARATOR"
+},
+{
+"word": "bilang",
+"start": 43.355,
+"end": 43.703,
+"speaker": "NARATOR"
+},
+{
+"word": "lebih",
+"start": 43.733,
+"end": 44.024,
+"speaker": "NARATOR"
+},
+{
+"word": "suka",
+"start": 44.049,
+"end": 44.281,
+"speaker": "NARATOR"
+},
+{
+"word": "bayar",
+"start": 44.301,
+"end": 44.592,
+"speaker": "NARATOR"
+},
+{
+"word": "sendiri.",
+"start": 44.617,
+"end": 45.082,
+"speaker": "NARATOR"
+},
+{
+"word": "Terus",
+"start": 45.472,
+"end": 45.774,
+"speaker": "RAKA"
+},
+{
+"word": "kenapa",
+"start": 45.8,
+"end": 46.162,
+"speaker": "RAKA"
+},
+{
+"word": "tetap",
+"start": 46.193,
+"end": 46.495,
+"speaker": "RAKA"
+},
+{
+"word": "ngikut?",
+"start": 46.521,
+"end": 46.943,
+"speaker": "RAKA"
+},
+{
+"word": "Tiap",
+"start": 47.33,
+"end": 47.573,
+"speaker": "NARATOR"
+},
+{
+"word": "orang",
+"start": 47.594,
+"end": 47.899,
+"speaker": "NARATOR"
+},
+{
+"word": "ngitung",
+"start": 47.925,
+"end": 48.351,
+"speaker": "NARATOR"
+},
+{
+"word": "buat",
+"start": 48.388,
+"end": 48.631,
+"speaker": "NARATOR"
+},
+{
+"word": "dirinya",
+"start": 48.652,
+"end": 49.078,
+"speaker": "NARATOR"
+},
+{
+"word": "sendiri.",
+"start": 49.115,
+"end": 49.602,
+"speaker": "NARATOR"
+},
+{
+"word": "Ujungnya",
+"start": 49.644,
+"end": 50.131,
+"speaker": "NARATOR"
+},
+{
+"word": "semua",
+"start": 50.173,
+"end": 50.477,
+"speaker": "NARATOR"
+},
+{
+"word": "rugi",
+"start": 50.504,
+"end": 50.747,
+"speaker": "NARATOR"
+},
+{
+"word": "bareng.",
+"start": 50.768,
+"end": 51.194,
+"speaker": "NARATOR"
+},
+{
+"word": "Oke.",
+"start": 51.351,
+"end": 51.703,
+"speaker": "NARATOR"
+},
+{
+"word": "Jalan",
+"start": 51.733,
+"end": 52.172,
+"speaker": "NARATOR"
+},
+{
+"word": "lagi.",
+"start": 52.211,
+"end": 52.65,
+"speaker": "NARATOR"
+},
+{
+"word": "Gimana",
+"start": 53.088,
+"end": 53.429,
+"speaker": "RAKA"
+},
+{
+"word": "kalau",
+"start": 53.458,
+"end": 53.742,
+"speaker": "RAKA"
+},
+{
+"word": "cara",
+"start": 53.767,
+"end": 53.994,
+"speaker": "RAKA"
+},
+{
+"word": "bayarnya",
+"start": 54.014,
+"end": 54.468,
+"speaker": "RAKA"
+},
+{
+"word": "diundi,",
+"start": 54.508,
+"end": 54.905,
+"speaker": "RAKA"
+},
+{
+"word": "tapi",
+"start": 54.94,
+"end": 55.167,
+"speaker": "RAKA"
+},
+{
+"word": "habis",
+"start": 55.187,
+"end": 55.471,
+"speaker": "RAKA"
+},
+{
+"word": "pesan?",
+"start": 55.495,
+"end": 55.836,
+"speaker": "RAKA"
+},
+{
+"word": "Mas...",
+"start": 55.986,
+"end": 56.353,
+"speaker": "DINDA"
+},
+{
+"word": "steaknya",
+"start": 56.385,
+"end": 56.874,
+"speaker": "DINDA"
+},
+{
+"word": "batal",
+"start": 56.917,
+"end": 57.223,
+"speaker": "DINDA"
+},
+{
+"word": "deh.",
+"start": 57.249,
+"end": 57.494,
+"speaker": "DINDA"
+},
+{
+"word": "Nasi",
+"start": 57.515,
+"end": 57.76,
+"speaker": "DINDA"
+},
+{
+"word": "goreng",
+"start": 57.781,
+"end": 58.148,
+"speaker": "DINDA"
+},
+{
+"word": "aja.",
+"start": 58.18,
+"end": 58.425,
+"speaker": "DINDA"
+},
+{
+"word": "Geng",
+"start": 58.566,
+"end": 58.793,
+"speaker": "RAKA"
+},
+{
+"word": "kamu",
+"start": 58.813,
+"end": 59.04,
+"speaker": "RAKA"
+},
+{
+"word": "tim",
+"start": 59.06,
+"end": 59.23,
+"speaker": "RAKA"
+},
+{
+"word": "bagi",
+"start": 59.245,
+"end": 59.472,
+"speaker": "RAKA"
+},
+{
+"word": "rata,",
+"start": 59.492,
+"end": 59.776,
+"speaker": "RAKA"
+},
+{
+"word": "atau",
+"start": 59.801,
+"end": 60.028,
+"speaker": "RAKA"
+},
+{
+"word": "bayar",
+"start": 60.048,
+"end": 60.332,
+"speaker": "RAKA"
+},
+{
+"word": "sendiri-sendiri?",
+"start": 60.356,
+"end": 61.265,
+"speaker": "RAKA"
+}
+]
+}
