@@ -31,9 +31,9 @@ Terpilih: E + kalimat C singkat. Uji: paham 1-2 dtk (foto dua orang tertawa), ko
 | 2 | Tiga tahun nggak ngobrol. Terakhir cuma saling like story. | - | 5-9 | Raka duduk di kasur, HP di tangan, foto di samping | - | fiksi |
 | 3 | Dia buka chat. Ngetik: "Dio, apa kabar?" Hapus. | teks chat terketik | 9-14 | layar chat: ketik, hapus | ketik, hapus | fiksi |
 | 4 | Ngetik lagi: "Eh, nemu foto lama nih." Hapus lagi. | teks chat | 14-19 | sama, tempo lebih cepat | ketik, hapus | fiksi |
-| 5 | Dulu Dio yang paling sering ngajak nongkrong. Sekarang? Dia pasti udah lupa. Chat tiba-tiba gini, pasti canggung. | - | 19-24 | bigFace Raka, bubble pikiran bergelombang | - | fiksi |
+| 5 | Sekarang? Dia pasti udah lupa. Chat tiba-tiba gini, pasti canggung. | - | 19-24 | bigFace Raka, bubble pikiran bergelombang | - | fiksi |
 | 6 | Jempolnya melayang di atas tombol kirim. | TERPUTUS | 24-27 | FREEZE, stempel TERPUTUS, hening 2,5 dtk | musik berhenti | - |
-| 7 | Ada penelitian yang nyuruh orang ngontak kenalan lama. Sebelum ngontak, mereka ditanya: menurutmu dia bakal seneng seberapa? Habis itu, orang yang dikontak ditanya juga. | - | 27-35 | dua kolom: PERKIRAAN vs REAKSI | - | #1 |
+| 7 | Ada penelitian yang nyuruh orang ngontak kenalan lama. Sebelum ngontak, mereka ditanya: menurutmu dia bakal seneng seberapa?  | - | 27-35 | dua kolom: PERKIRAAN vs REAKSI | - | #1 |
 | 8 | Hasilnya, yang ngontak cenderung meremehkan. Yang dikontak, lebih senang dari perkiraan. | - | 35-41 | kolom REAKSI lebih tinggi dari PERKIRAAN, tanpa angka | - | #1 |
 | 9 | Menurut penelitinya, yang nerima lebih fokus ke rasa kaget yang menyenangkan. Yang ngirim sibuk mikirin canggungnya. | - | 41-48 | dua kepala: satu penuh tanda tanya canggung, satu bintang kaget | - | #1 (mekanisme = dugaan peneliti) |
 | 10 | Satu catatan: penelitiannya buat kenalan yang riwayatnya baik, bukan yang pernah berantem. | - | 48-53 | papan catatan kecil | - | #1 batas |
@@ -42,7 +42,7 @@ Terpilih: E + kalimat C singkat. Uji: paham 1-2 dtk (foto dua orang tertawa), ko
 | 13 | Dio juga lagi liatin foto itu. Katanya, udah seminggu dia mau chat duluan, tinggal nunggu berani. | - | 58-60 | split: foto di layar Dio = foto di opening | tawa lama (callback) | fiksi |
 
 ## Teks TTS (tanpa tag, angka jadi kata)
-Raka nemu foto lama di laci. Dia sama Dio, SMA, ketawa lebar. Tiga tahun nggak ngobrol. Terakhir cuma saling like story. Dia buka chat. Ngetik: "Dio, apa kabar?" Hapus. Ngetik lagi: "Eh, nemu foto lama nih." Hapus lagi. Dulu Dio yang paling sering ngajak nongkrong. Sekarang? Dia pasti udah lupa. Chat tiba-tiba gini, pasti canggung. Jempolnya melayang di atas tombol kirim. [TERPUTUS] Ada penelitian yang nyuruh orang ngontak kenalan lama. Sebelum ngontak, mereka ditanya: menurutmu dia bakal seneng seberapa? Habis itu, orang yang dikontak ditanya juga. Hasilnya, yang ngontak cenderung meremehkan. Yang dikontak, lebih senang dari perkiraan. Menurut penelitinya, yang nerima lebih fokus ke rasa kaget yang menyenangkan. Yang ngirim sibuk mikirin canggungnya. Satu catatan: penelitiannya buat kenalan yang riwayatnya baik, bukan yang pernah berantem. [LANJUT] Raka tekan kirim. Semenit kemudian: "Raka? Ini beneran kamu?" Dio juga lagi liatin foto itu. Katanya, udah seminggu dia mau chat duluan, tinggal nunggu berani.
+Raka nemu foto lama di laci. Dia sama Dio, SMA, ketawa lebar. Tiga tahun nggak ngobrol. Terakhir cuma saling like story. Dia buka chat. Ngetik: "Dio, apa kabar?" Hapus. Ngetik lagi: "Eh, nemu foto lama nih." Hapus lagi. Sekarang? Dia pasti udah lupa. Chat tiba-tiba gini, pasti canggung. Jempolnya melayang di atas tombol kirim. [TERPUTUS] Ada penelitian yang nyuruh orang ngontak kenalan lama. Sebelum ngontak, mereka ditanya: menurutmu dia bakal seneng seberapa?  Hasilnya, yang ngontak cenderung meremehkan. Yang dikontak, lebih senang dari perkiraan. Menurut penelitinya, yang nerima lebih fokus ke rasa kaget yang menyenangkan. Yang ngirim sibuk mikirin canggungnya. Satu catatan: penelitiannya buat kenalan yang riwayatnya baik, bukan yang pernah berantem. [LANJUT] Raka tekan kirim. Semenit kemudian: "Raka? Ini beneran kamu?" Dio juga lagi liatin foto itu. Katanya, udah seminggu dia mau chat duluan, tinggal nunggu berani.
 
 PAYOFF: menjawab core question (ragu karena salah hitung), dan foto opening kembali di layar Dio.
 SUMBER AKHIR: Liu, Rim, Min & Min, "The Surprise of Reaching Out: Appreciated More Than We Think", Journal of Personality and Social Psychology 124(4), 2023 (via sekunder; abstrak belum dibuka). Pendukung (tidak dikutip di VO): Kumar & Epley 2018; studi Communications Psychology 2024 (via sekunder).
@@ -56,5 +56,5 @@ RETENTION MAP (penilaian editorial, bukan prediksi; skor risiko drop 1-5):
 | 27-41 | riset | 3 | paling berisiko; jaga visual dua kolom bergerak, tanpa istilah teknis |
 | 41-53 | mekanisme + batas | 3 | kalimat batas pendek, jangan jadi kuliah |
 | 53-60 | LANJUT + payoff | 1 | foto kembali di layar Dio |
-Tidak ada segmen skor 4 atau 5. Kalimat yang bisa dipotong bila lewat 60 dtk: "Habis itu, orang yang dikontak ditanya juga."
+Tidak ada segmen skor 4 atau 5. Kalimat yang bisa dipotong bila lewat 60 dtk: ""
 Catatan hook: opening foto/laci beda dari #17-#23. Tanpa nomor episode di teks layar.

@@ -1,5 +1,15 @@
 # STATUS (baca ini dulu, lalu ikuti `WORKFLOW.md`)
 
+## Video "Chat Duluan" (1 Des 2026), RENDER FINAL SELESAI, 64,4 dtk, belum cover/caption/Drive
+- Topik 1 dari 4 ide (user): teman lama, ngetik-hapus chat, ragu kirim. Format Potong di Puncak (TERPUTUS di jempol di atas tombol kirim, LANJUT di "Raka tekan kirim"). Pilar 2 Social. Lensa 5S diuji pertama kali (`brand/kerangka-5s.md`, dari ringkasan PDF postingan Tuan Le; postingan asli tidak terbaca).
+- Riset `riset/chat-duluan.md`: Liu, Rim, Min & Min, JPSP 2023 (penghubung meremehkan seberapa dihargai; via sekunder, abstrak belum dibuka karena PubMed/PMC/apa.org diblokir); pendukung Kumar & Epley 2018 dan studi Communications Psychology 2024 (via sekunder). Replikasi independen tidak ditemukan. VO tanpa angka, "cenderung", batas "riwayat baik". Raka, Dio, akhir cerita fiktif.
+- Naskah `naskah/chat-duluan.md` (+ `-tts.md`): G3 di-ACC; dua kalimat dipotong demi durasi (akibatnya VO berbunyi "Sekarang? Dia pasti udah lupa."; user memilih membiarkan).
+- Hasil: 64,44 dtk, 17 shot, style `komikMint` (dipilih user), VO Gemini Charon (model `gemini-3.1-flash-tts-preview` karena model standar kena 429; atempo 1,1; hening 2,5 dtk @24,8). MP4 8,4 MB di `studio/projects/chat-duluan-shorts/out/Chat_Duluan.mp4` (tidak di git).
+- QC teknis: -14,6 LUFS; true peak render awal -0,8 dBTP (GAGAL) diperbaiki dengan `alimiter` jadi -1,3 dBTP pada file akhir (satu langkah ffmpeg manual di luar `produksi.sh`).
+- Opening BARU: insert laci terbuka + tangan mengambil foto; ending kembali ke foto yang sama. Tanpa nomor episode.
+- Sisa: cover (adegan foto/layar chat + teks 2-4 kata, warna komikMint), caption <=150 karakter + komentar pertama (humanizer), arsip, Drive, UKUR 24-48 jam terhadap #17-#23 (uji lensa 5S dan opening foto).
+- Pelajaran: (1) `produksi.sh init` butuh path absolut untuk VO. (2) Helper dari #23 yang disalin harus menyertakan semua dependensi (dustBeam, sweat); `GY` bentrok jika dideklarasi ulang. (3) Elemen penting jangan di y>1250 (tertutup caption baku). (4) Render awal true peak -0,8: tambahkan limiter sebelum QC.
+
 ## Merge reengineering (28 Nov 2026, izin user)
 - Cabang `claude/trusting-heisenberg-tf11zf` (strategi v2, 7 skill, WORKFLOW 18 langkah + 5 gerbang, tools skor-ide/cek-naskah/qc-teknis/analitik) DIGABUNG. `CLAUDE.md` versi ringkas dari cabang itu dipakai; aturan lama ada di `brand/aturan-operasional.md`; aturan user sesudahnya (opening berganti, cover adegan, TANPA NOMOR EPISODE) ditambahkan di akhir `CLAUDE.md`.
 - **Aturan baru user 28 Nov: tanpa nomor episode** di video, cover, judul, caption (cover Disuruh Jadi Males sudah dirender ulang tanpa badge, margin dirapikan ke tengah).
