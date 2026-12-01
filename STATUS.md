@@ -1,12 +1,13 @@
 # STATUS (baca ini dulu, lalu ikuti `WORKFLOW.md`)
 
-## Video "Bayar QRIS Nggak Kerasa" (1 Des 2026), RENDER FINAL SELESAI, 62,3 dtk, belum cover/caption/Drive
+## Video "Bayar QRIS Nggak Kerasa" (1 Des 2026), RENDER FINAL + cover + caption SELESAI, 62,3 dtk, Drive (kecuali MP4)
 - Topik dari user (dipilih dari 3 ide sisa): Decisions & Money. Format Potong di Puncak (TERPUTUS di "Satu baris bikin dia diem", LANJUT di "Sari baca barisnya lagi"). Lensa 5S diuji kedua kali. Opening BARU: struk kecil menumpuk + bunyi bip, tanpa tokoh dan tanpa teks besar.
 - Riset `riset/qris-nggak-kerasa.md`: BUKTI CAMPUR menjadi inti ("populer, tapi belum pasti"). Prelec & Simester 2001 (kartu: mau bayar lebih), Schomburgk, Belli & Hoffmann 2024 (meta-analisis, efek kecil dan melemah), Liu & Dewitte 2021 (replikasi gagal), preprint arXiv (rasa sakit membayar bukan mediator), survei QRIS Gen Z Makassar (korelasional). Semua via sekunder; jurnal pemasaran tidak ada di PubMed. Eksperimen QRIS spesifik tidak ditemukan. VO tanpa angka. Sari, kisah, harga struk fiktif.
 - Suara: Gemini kena 429 di semua model TTS (kuota habis), user memilih **Edge TTS** (`id-ID-ArdiNeural`, rate +25%) sebagai PENGECUALIAN dari aturan Gemini/ElevenLabs untuk video ini. Edge TTS butuh `pip install edge-tts`, host `speech.platform.bing.com` di allowlist environment, dan opsi `--proxy "$HTTPS_PROXY"` (skrip `tools/gemini_tts.py --engine edge` belum meneruskan proxy). Hening 2,5 dtk disisipkan @23,33.
 - Environment "video motion graphic": host yang ditambah atas persetujuan user 1 Des: pubmed.ncbi.nlm.nih.gov, pmc.ncbi.nlm.nih.gov, speech.platform.bing.com. WebFetch tetap gagal DNS untuk PubMed/PMC setelah itu (curl lewat proxy 200); abstrak studi belum dibuka.
 - Hasil: 62,30 dtk, 17 shot, style `komikJingga` (pilihan user), -13,9 LUFS, true peak -1,5 dBTP, QC teknis 0 GAGAL tanpa perbaikan manual. MP4 8,3 MB di `studio/projects/qris-nggak-kerasa-shorts/out/` (tidak di git).
-- Sisa: cover, caption <=150 karakter + komentar pertama (humanizer), Drive (MP4 8 MB melewati batas ~3,1 MB per panggilan konektor; unggah manual), arsip, UKUR 24-48 jam terhadap #17-#23 dan Chat Duluan.
+- Cover `caption/qris-nggak-kerasa-shorts-cover.png` (komikJingga, tanpa nomor), caption `caption/qris-nggak-kerasa-shorts.md` (TikTok 136 karakter + YouTube + komentar pin/pertama). Drive `25 - Bayar QRIS Nggak Kerasa` (id 1TMS47C3K3fLxtWIIckadSUjnO54MtpJ2): cover, caption, naskah, VO mp3. MP4 8,3 MB BELUM di Drive (melewati batas ~3,1 MB per panggilan konektor; unggah manual).
+- Sisa: unggah MP4 manual, arsip, UKUR 24-48 jam terhadap #17-#23 dan Chat Duluan.
 - Pelajaran: (1) Hook > 4 dtk GAGAL di cek-sutradara: pecah s01 jadi s01 + s01b; shot berakhiran huruf (`s01b`) tidak masuk glob `s[0-9][0-9]_*` sehingga tidak tampil di `safe.png`. (2) Elemen penting di bawah y 1250 tertutup caption; sticker dinaikkan. (3) aiohttp/edge-tts tidak membaca HTTPS_PROXY: pakai `--proxy`. (4) Kolom `shots.tsv` wajib 8 (amb `-`).
 
 ## Video "Chat Duluan" (1 Des 2026), RENDER FINAL SELESAI, 64,4 dtk, belum cover/caption/Drive
