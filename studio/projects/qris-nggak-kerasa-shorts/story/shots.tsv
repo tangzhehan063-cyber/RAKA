@@ -1,0 +1,20 @@
+# id	start	end	set	transisi	sfx	amb	line | scene
+@title Bayar QRIS Nggak Kerasa
+@music 0-12 calm 0.25; 12-23.3 tension 0.2; 25.8-47.2 calm 0.25; 47.2-62.3 hopeful 0.35
+s01	0.0	2.0	komik	cut	0.25 pop -12	-	Senin kopi | struk KOPI muncul, tanpa tokoh
+s01b	2.0	4.3	komik	cut	0.1 pop -12; 1.0 pop -12	-	Selasa parkir dan gorengan | struk PARKIR dan GORENGAN menumpuk
+s02	4.3	6.3	komik	cut	0.25 pop -12	-	Rabu ojek | struk ojek, tumpukan makin tinggi
+s03	6.3	8.4	komik	cut	1.3 swish -14	-	Semuanya Sari bayar pakai scan | Sari di kasir, HP, kode QR
+s04	8.4	12.0	komik	cut	0.2 phonebuzz -14; 1.4 phonebuzz -14; 2.6 phonebuzz -14	-	Bip Bip Bip | scan QR, tiga bip
+s05	12.0	14.6	komik	cut	0.3 swish -14	-	Minggu malam buka riwayat saldo | layar saldo penuh
+s06	14.6	17.5	komik	cut	0.9 hit -10	-	Tinggal separuh padahal gajian belum sebulan | bar saldo menyusut, kalender
+s07	17.5	20.2	komik	cut	0.4 pop -14	-	Anehnya nggak ngerasa ngeluarin apa-apa | bigFace Sari bingung
+s08	20.2	26.3	komik	cut	3.1 impact -10	-	Scroll ke bawah satu baris bikin diem | riwayat digulir, FREEZE, TERPUTUS, hening
+s09	26.3	30.9	komik	whip	0.1 swish -14; 2.0 pop -14	-	Eksperimen lama kartu mau bayar lebih mahal | dua batang KARTU vs TUNAI
+s10	30.9	34.2	komik	cut	0.3 pop -14	-	Penjelasannya rasa sakit membayar lebih ringan | dompet tunai vs scan
+s11	34.2	38.9	komik	cut	0.2 hit -10; 1.9 pop -14	-	Tapi buktinya campur tinjauan besar efek kecil makin melemah | stempel BUKTI CAMPUR, batang menyusut
+s12	38.9	41.4	komik	cut	0.3 pop -14	-	Satu penelitian ulang nggak nemuin efeknya | stempel ULANG, batang kosong
+s13	41.4	47.2	komik	cut	0.3 pop -14; 3.0 pop -14	-	QRIS belum ada eksperimen baru survei hubungan | dua panel EKSPERIMEN ? dan SURVEI
+s14	47.2	51.2	komik	whip	0.1 swish -14; 2.2 pop -14	-	Sari baca barisnya lagi kopi lima kali seminggu | LANJUT, riwayat KOPI x5
+s15	51.2	56.7	komik	cut	0.3 pop -14; 2.2 pop -14	-	Nggak nyalahin QRIS satu aturan tiap malam lihat total | kertas aturan
+s16	56.7	62.3	komik	cut	2.2 phonebuzz -14; 3.2 pop -14	-	Besoknya scan kopi lagi Bip kali ini lihat angkanya | scan, saldo terlihat, loop ke opening
