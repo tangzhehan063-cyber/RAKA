@@ -1,6 +1,6 @@
 # Produksi teknis (engine GrowKaz, shot, render, distribusi)
 
-> Dipindah dari WORKFLOW.md lama (23 Nov 2026). Dipakai di STEP 10–16 pada `WORKFLOW.md` baru. Isi tidak diubah selain penomoran; perintah `tools/produksi.sh` tetap sama.
+> Dipindah dari workflow lama (`archive/old-workflows/WORKFLOW-explainer-v2.md`) (23 Nov 2026). Dipakai di STEP 10–16 pada `WORKFLOW.md` baru. Isi tidak diubah selain penomoran; perintah `tools/produksi.sh` tetap sama.
 
 ## 4. VO → timeline (2 perintah)
 - `tools/produksi.sh init <slug> "<content_url VO>"`

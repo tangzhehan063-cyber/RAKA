@@ -1,5 +1,7 @@
 # Script engine (STEP 5–6): retention dulu
 
+> **Konteks (2 Des 2026):** mesin naskah **penjelas** (hook, riset). Naskah film: `brand/film-pendek.md` A dan skill retention-scriptwriter mode film.
+
 Menggantikan "Pukulan ke-99" sebagai aturan wajib (kerangka lama tetap boleh sebagai salah satu opsi, `brand/kerangka-cerita.md`).
 
 ## Kerangka longgar

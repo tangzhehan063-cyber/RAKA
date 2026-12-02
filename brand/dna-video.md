@@ -1,6 +1,8 @@
 # DNA Video: ciri khas yang WAJIB sama di setiap video
 
-> **Diperbarui 23 Nov 2026 (strategi v2).** Channel = penjelas perilaku sehari-hari berbasis riset (6 pilar, `brand/strategi-channel.md`). Yang WAJIB hanya §1 Isi (butir 1 dan 4), §3 tokoh bila ada tokoh, caption/zona aman, suara §5. Struktur §2, hal wajib §4, dan kalimat tanda tangan §6 kini **pilihan**, bukan keharusan; naskah mengikuti `brand/naskah-engine.md`.
+> **Konteks (2 Des 2026):** aturan "wajib" Isi (fakta riset), loop, kamera di setiap shot di bawah adalah DNA **video penjelas lama**. Film pendek memakai `brand/film-pendek.md`; yang tetap berlaku untuk film hanya caption/zona aman, suara §5, dan tanpa nomor episode.
+
+> **Diperbarui 23 Nov 2026 (strategi v2).** Channel = penjelas perilaku sehari-hari berbasis riset (6 pilar, `archive/explainer/brand/strategi-channel.md`). Yang WAJIB hanya §1 Isi (butir 1 dan 4), §3 tokoh bila ada tokoh, caption/zona aman, suara §5. Struktur §2, hal wajib §4, dan kalimat tanda tangan §6 kini **pilihan**, bukan keharusan; naskah mengikuti `brand/naskah-engine.md`.
 
 Channel ini dulu satu niche self-improvement (ScriptForge 1.1–1.5); topik kini mengikuti pilar baru.
 Setiap video **berdiri sendiri**: topik, cerita, dan tokohnya baru. Jangan melanjutkan cerita video sebelumnya kecuali user memintanya.

@@ -1,4 +1,11 @@
-# STATUS (baca ini dulu, lalu ikuti `WORKFLOW.md`)
+# STATUS (baca ini dulu, lalu ikuti `WORKFLOW.md`; alur film sejak 2 Des 2026)
+
+## 2 Des 2026: REFOCUS ke film animasi pendek (cabang `claude/refocus-short-film`, PR ke main)
+- RAKA = sistem produksi **film animasi pendek** di GrowKaz. Alur: `WORKFLOW.md` (12 tahap, 5 gerbang). Pedoman: `brand/film-pendek.md`. Hierarki instruksi di `CLAUDE.md`. Penjelas lama diarsipkan (`archive/README.md`).
+- Motion Intelligence v0.4 aktif untuk film (tahap 6 dan 8) setelah benchmark `studio/projects/uji-film-gerak-shorts`: render 19 dtk, hash 456 frame identik dua kali, `cek-sutradara --film` 0 GAGAL. Bukti dan keterbatasan: `research/motion-intelligence-film.md`.
+- `tools/cek-sutradara.py`: `--film` + bagian 8 GERAK (bagian 1-7 identik dengan versi lama di 3 proyek uji).
+- Belum diuji: audio film, shot 3D `T.dolly`, film penuh 60-90 dtk. Kandidat engine/alat: `brand/film-pendek.md` G.
+- Pekerjaan film Tukang Parkir (belum di-commit, tidak masuk PR ini) ada di working tree sesi sebelumnya; user minta tidak di-push.
 
 ## Video "Masuk Kamar, Lupa Mau Ngapain" (1-2 Des 2026), RENDER FINAL SELESAI, 59,2 dtk, belum cover/caption/Drive
 - Topik dari user (pilar 3 Memory & Perception, dari daftar ide sisa). Format Potong di Puncak (TERPUTUS di "Mau ngambil apa tadi?", LANJUT di "Dimas nutup kulkas"). Lensa 5S diuji ketiga kali. Opening BARU: insert dua kaki melewati ambang pintu (KAMAR/DAPUR), tanpa teks besar.

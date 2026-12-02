@@ -1,5 +1,7 @@
 # Kerangka "Pukulan ke-99" (OPSI naskah sejak 23 Nov; dulu wajib 12 Nov. Default baru: `brand/naskah-engine.md`)
 
+> **Konteks (2 Des 2026):** kerangka penjelas "Pukulan ke-99"; opsional. Film: `brand/film-pendek.md` A.
+
 Inti: cerita yang menyamar jadi nasihat. Penonton datang untuk cerita, pulang dengan validasi.
 
 | # | Babak | Fungsi | ±75 dtk |
