@@ -5,6 +5,8 @@ description: Keahlian sutradara untuk video RAKA (stickman self-improvement, Sho
 
 # Sutradara RAKA
 
+> **Film pendek (2 Des 2026):** bagian A-F dikalibrasi untuk video penjelas 25-45 dtk. Untuk film, DNA (loop, hook vonis, kamera bergerak di tiap shot, ≥4 gerak kamera) **tidak wajib**; yang tetap dipakai: waktu baca, suara, zona aman, ritme beralasan, kamera beralasan. Jalankan `python3 tools/cek-sutradara.py <slug> --film`; arahan gerak: skill `motion-intelligence`.
+
 Aturan angka lengkap (naskah, arahan per kalimat, angka gerak, momen khas, larangan, cara mengukur) ada di **`brand/sutradara.md`**; palet menurut emosi di **`brand/palet-emosi.md`**; DNA di **`brand/dna-video.md`** (DNA menang bila bertabrakan). Skill ini = cara memakainya + alat pemeriksa. Diporting dari skill `sutradara` repo Channel-Penjelasan (14 Nov 2026) dan disesuaikan ke engine 2D canvas stickman (`studio/`), bukan Remotion.
 Urutan nilai film: **suara → ritme → kamera → penyutradaraan**. Frame cantik hanya titik awal.
 

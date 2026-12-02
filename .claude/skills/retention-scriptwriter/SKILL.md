@@ -1,6 +1,6 @@
 ---
 name: retention-scriptwriter
-description: Menulis hook dan naskah short-form RAKA yang mengutamakan retensi (STEP 5-6): minimal 5 hook (verdict, contradiction, confession, curiosity, visual), 3 pendekatan naskah (story, curiosity, direct), pilih satu, tulis naskah lengkap dengan teks layar, isyarat visual/SFX, kutipan riset. Pakai setelah research brief jadi dan sebelum retention-editor.
+description: Menulis naskah film pendek RAKA (narasi, dialog, struktur adegan, ending), dan hook/naskah short-form berorientasi retensi. Mode film adalah default sejak 2 Des 2026 (WORKFLOW tahap 4); mode penjelas lama ada di bagian bawah. Menulis hook (STEP 5-6 lama): minimal 5 hook (verdict, contradiction, confession, curiosity, visual), 3 pendekatan naskah (story, curiosity, direct), pilih satu, tulis naskah lengkap dengan teks layar, isyarat visual/SFX, kutipan riset. Pakai setelah research brief jadi dan sebelum retention-editor.
 ---
 # retention-scriptwriter
 
@@ -16,3 +16,11 @@ description: Menulis hook dan naskah short-form RAKA yang mengutamakan retensi (
 
 ## Quality gate
 Hook ≤12 kata atau satu gambar jelas; setiap angka ada di brief; cek-naskah tanpa GAGAL; durasi sesuai kecepatan baca 2,2–3,4 kata/dtk; payoff menjawab core question.
+
+## Mode film (default sejak 2 Des 2026)
+**Input:** film bible (`templates/film-bible.md`), arah user. **Output:** `naskah/<slug>.md` (logline, struktur adegan, narasi/dialog per adegan, momen khas, ending) + teks TTS polos. Tahap 4 di `WORKFLOW.md` → **G3**.
+1. Logline dan struktur dulu, baru narasi/dialog. Satu tokoh, satu keinginan, satu hambatan, satu perubahan; payoff emosional di akhir.
+2. Narasi dan dialog lisan, pendek; tiap baris menambah cerita, emosi, atau gambar. Tidak wajib hook vonis, loop, CTA, atau kalimat tanda tangan; pembuka boleh pelan bila frame 0 menarik.
+3. Fiksi murni tanpa klaim fakta; bila menyentuh fakta, sumbernya di bible, tanpa angka karangan.
+4. Lewat `anthropic-skills:humanizer`; angka jadi kata di teks TTS; `tools/cek-naskah.py` hanya bila ada research brief.
+*Mode penjelas lama (hook A-E, research brief) di bawah ini = referensi, bukan alur aktif.*

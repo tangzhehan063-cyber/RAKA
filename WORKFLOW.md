@@ -1,36 +1,28 @@
-# WORKFLOW RAKA (v2, 23 Nov 2026): dari audiens sampai post-mortem
+# WORKFLOW RAKA: film animasi pendek (v3, 2 Des 2026)
 
-Satu video ≈ satu chat. Semua perintah dari root repo. Bahasa Indonesia. Detail teknis engine/render/distribusi: `brand/produksi-teknis.md` (workflow lama langkah 4–7 dipindah ke sana, tidak dihapus).
-**Gerbang persetujuan user (hanya 5):** G1 topik · G2 angle riset · G3 naskah final · G4 suara (mesin + hasil) & storyboard/palet bila arah berubah · G5 contact sheet sebelum render final (kecuali user minta mode autonomous). Selebihnya Claude jalan sendiri; jangan minta ACC untuk hal kecil.
-Setiap tahap: **INPUT → PROSES → OUTPUT → GATE (kualitas) → NEXT**.
+Satu film ≈ satu chat. Perintah dari root repo. Bahasa Indonesia. Pedoman komponen dan dukungan engine: `brand/film-pendek.md`. Detail teknis render/distribusi: `brand/produksi-teknis.md`. Workflow penjelas 18 langkah lama: `archive/old-workflows/WORKFLOW-explainer-v2.md` (tidak aktif).
+**Gerbang (5, hanya keputusan penting):** G1 konsep · G2 naskah · G3 suara + palet · G4 contact sheet/animatic · G5 hasil akhir. Tahap lain jalan sendiri; tidak minta ACC untuk hal kecil. Render final dilarang sebelum G2 dan G4 kecuali user minta mode autonomous.
 
-| # | Tahap | Skill | Input → Output | Quality gate |
+| # | Tahap | Skill / alat | Output | Quality gate |
 |---|---|---|---|---|
-| 0 | Inisialisasi sesi | – | `git fetch origin` + merge cabang `claude/*` yang belum masuk; baca `STATUS.md`, `analitik/video.csv`; container baru: `tools/produksi.sh setup` → konteks siap | STATUS terbaca, repo bersih, tahu video berikutnya |
-| 1 | Audience discovery | content-strategist | strategi + data + (ScrapeMedsos ≤4 kredit) → daftar pain konkret (hipotesis bila tanpa data) | semua pain berupa kejadian sehari-hari |
-| 2 | Ideasi | content-strategist | pain → 10 ide `templates/ide.md`, skor `tools/skor-ide.py` | ≥4 pilar, riset dicek awal |
-| 3 | Pemilihan topik | content-strategist | 10 ide → 3 terbaik + 1 eksperimental → **G1** | gate riset lolos |
-| 4 | Riset | psychology-researcher | topik → `riset/<slug>.md` (research brief) → **G2** | Tier 1 + replikasi dicek, 8 larangan lolos |
-| 5 | Eksplorasi hook | retention-scriptwriter | brief → ≥5 hook (A–E), 1 terpilih | hook paham 1–2 dtk, konkret, dibayar |
-| 6 | Penulisan naskah | retention-scriptwriter | brief + hook → 3 pendekatan → pilih 1 → `naskah/<slug>.md` + teks TTS | `tools/cek-naskah.py` tanpa GAGAL, humanizer |
-| 7 | Retention review | retention-editor | naskah → retention map, potongan, revisi | tak ada segmen skor 5 |
-| 8 | Persetujuan naskah | – | **G3** user ACC; caption + komentar pertama menyusul (`CLAUDE.md`) | user ACC |
-| 9 | Produksi audio | (audio.md) | teks TTS → tanya mesin (Gemini/ElevenLabs) **G4** → VO → timestamp (`align_teks.py`/Scribe) → `produksi.sh timeline` | VO jelas, jeda wajar, timeline benar |
-| 10 | Storyboard | storyboard-director | naskah + timeline → `shots.tsv`, storyboard, pilihan palet (`produksi.sh palet`) | tiap scene punya fungsi + alasan; `produksi.sh cek` tanpa GAGAL |
-| 11 | Animatic | storyboard-director | `python3 tools/animatic.py <slug>` → cek timing | potongan jatuh di awal kata |
-| 12 | Implementasi video | video-engineer | storyboard → kode adegan → `produksi.sh sheet` → **G5** | `safe.png` bersih, `brand/cek-bug.md` |
-| 13 | QC teknis | video-engineer | render → `python3 tools/qc-teknis.py <mp4> --durasi N` | tanpa GAGAL |
-| 14 | QC konten | retention-editor | video + `templates/qc-konten.md` | semua poin lolos; gagal → kembali ke 6/10 |
-| 15 | Render final | video-engineer | `tools/produksi.sh final <slug>` (background) → MP4 | QC teknis ulang bila ada render ulang |
-| 16 | Persiapan publish | – | cover (`produksi.sh cover`), caption ≤150 karakter (+YouTube Shorts bila diminta), arsip, Drive, STATUS; distribusi per `brand/produksi-teknis.md` §7 | caption tak lebih kuat dari video; humanizer |
-| 17 | Analitik | performance-analyst | data dari user (24–48 jam) → `analitik/video.csv` → `tools/analitik.py` | kolom tak tersedia dibiarkan kosong |
-| 18 | Post-mortem | performance-analyst | `templates/post-mortem.md` → eksperimen berikutnya `analitik/eksperimen.md` | satu variabel, n disebut |
+| 0 | Mulai sesi | – | `git fetch`, baca `STATUS.md`; container baru `produksi.sh setup` | konteks siap |
+| 1 | Story concept | retention-scriptwriter | logline, genre, struktur 5 bagian, momen khas (`templates/film-bible.md` bagian 1-5) | keinginan-hambatan-perubahan jelas |
+| 2 | Genre + arah visual | storyboard-director, growkaz-style | bible bagian 7: gaya/palet, cahaya, set, ritme kamera | pilihan beralasan genre → **G1** (konsep + arah, satu pesan ke user) |
+| 3 | Character development | – | bible bagian 6; `scenes/cast.js` (outfit, warna, postur) | tokoh dikenali di siluet + warna |
+| 4 | Script + dialog | retention-scriptwriter → retention-editor | `naskah/<slug>.md` + teks TTS; humanizer | tegangan/payoff dinilai → **G2** |
+| 5 | Voice-over planning/recording | `tools/gemini_tts.py` / ElevenLabs | tanya mesin → VO → `align_teks.py` → `produksi.sh timeline` | **G3** (mesin + hasil + palet via `produksi.sh palet`) |
+| 6 | Storyboard + shot planning | storyboard-director + **motion-intelligence** | `story/shots.tsv`, `story/motion.md` (niat gerak, bobot, kamera + alasan, tahan) → `produksi.sh shots`, `cek --film` | tiap shot punya fungsi dan alasan kamera |
+| 7 | Asset creation | video-engineer | set (`scenes/sets/`), prop, cast, SFX/ambience terdaftar | aset memakai library bila ada |
+| 8 | Animation production | video-engineer + **motion-intelligence** | `scenes/shots/*.js` mengikuti motion.md; `produksi.sh sheet`; cek `safe.png`, frame momen kunci | **G4** (contact sheet, + animatic bila gerak penting) |
+| 9 | Sound design + musik | audio.md, `studio/audio` | `sfx/amb` per shot, foley pada gambar, musik/hening, mix | -14 LUFS ±1,5, TP ≤ -1 |
+| 10 | Rendering | video-engineer | `produksi.sh final <slug>` (background) | render selesai tanpa error |
+| 11 | QC | `qc-teknis.py`, `cek-sutradara.py --film`, `templates/qc-film.md` | laporan QC | tanpa GAGAL; kegagalan kembali ke tahap yang ditunjuk templat |
+| 12 | Revisi + delivery | – | cover (`produksi.sh cover`), caption ≤150 (humanizer), Drive, STATUS | **G5** |
 
 ## Aturan lintas tahap
-- **Provider tidak berubah:** VO = Gemini TTS atau ElevenLabs (pilih user tiap video); aturan hemat ElevenLabs di `CLAUDE.md`. Tanpa AI image/video generation, tanpa API baru.
-- **Render final sebelum naskah dan storyboard/sheet disetujui:** dilarang, kecuali user minta mode autonomous secara eksplisit.
-- **Commit/push/PR hanya bila diizinkan.** Aturan lama "video selesai → PR → merge sendiri" tetap berlaku untuk distribusi video yang diminta user (`KEPUTUSAN.md` 16 Nov); perubahan sistem (dokumen/skill/tools) memerlukan izin eksplisit.
-- Hemat token: jangan baca JSON mentah (pakai `tools/scrape_ringkas.py`/`jq`); jangan baca engine/kode video lama bila contekan cukup; panggilan independen paralel; render penuh di background tanpa polling.
-- Panel Studio (artifact) dan alur `db_write`: tetap tersedia, lihat `brand/produksi-teknis.md` dan STATUS lama; bukan wajib.
-- Mode cepat konfirmasi lama (3 titik ACC) digantikan 5 gerbang di atas.
-- Dry run contoh (tanpa render/kredit): `naskah/dry-run-buka-hp.md`.
+- **Provider tidak berubah:** VO = Gemini TTS atau ElevenLabs (pilih user); tanpa AI visual generation.
+- **Commit/push/PR hanya dengan izin.** Pengecualian lama (PR + merge sendiri setelah video selesai atas permintaan user, `KEPUTUSAN.md` 16 Nov) berlaku bila user memintanya.
+- **Motion-intelligence** dipanggil hanya di tahap 6 dan 8.
+- Hemat token: jangan baca JSON mentah; jangan baca kode video lama bila contekan di `brand/growkaz/engine-api.md` cukup; render penuh di background.
+- Film fiksi murni tanpa klaim fakta tidak memakai research brief. Bila ada klaim fakta, sumber di bible (tanpa angka karangan).
+- Benchmark/uji gerak: `studio/projects/uji-film-gerak-shorts` (contoh `story/motion.md` dan kode `act(T)`).

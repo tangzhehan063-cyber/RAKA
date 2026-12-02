@@ -1,6 +1,6 @@
 # Lensa 5S (Stop, Stay, Feel, Finish, Send): UJI, bukan aturan wajib
 
-Sumber: ringkasan PDF dari postingan Tuan Le (@tuanle, X, status 2127094045239566601), diterima dari user 1 Des 2026. Postingan aslinya TIDAK terbaca (x.com diblokir, kredit ScrapeMedsos habis); isi di bawah adalah ringkasan sekunder. Klaim "4 miliar views" tidak diverifikasi. Istilah psikologi di ringkasan (mere exposure, narrative transportation, social currency) tidak boleh dikutip di VO sebagai riset tanpa sumber (`brand/riset.md`).
+Sumber: ringkasan PDF dari postingan Tuan Le (@tuanle, X, status 2127094045239566601), diterima dari user 1 Des 2026. Postingan aslinya TIDAK terbaca (x.com diblokir, kredit ScrapeMedsos habis); isi di bawah adalah ringkasan sekunder. Klaim "4 miliar views" tidak diverifikasi. Istilah psikologi di ringkasan (mere exposure, narrative transportation, social currency) tidak boleh dikutip di VO sebagai riset tanpa sumber (`archive/explainer/brand/riset.md`).
 
 Status: uji coba di satu naskah (video berikutnya). Setelah ada data (`analitik/`), baru diputuskan jadi aturan baku atau dibuang.
 

@@ -1,0 +1,120 @@
+{
+ "title": "uji film gerak",
+ "duration": 19.0,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 3.0,
+   "line": "",
+   "scene": "establishing: tokoh menatap kotak",
+   "set": "street",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "wind",
+     "gain": -24
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s02",
+   "start": 3.0,
+   "end": 7.5,
+   "line": "",
+   "scene": "jongkok, antisipasi, angkat",
+   "set": "street",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 7.5,
+   "end": 11.5,
+   "line": "",
+   "scene": "membawa kotak",
+   "set": "street",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "footstep",
+     "gain": -20
+    },
+    {
+     "at": 1.4,
+     "name": "footstep",
+     "gain": -20
+    },
+    {
+     "at": 2.6,
+     "name": "footstep",
+     "gain": -20
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 11.5,
+   "end": 15.0,
+   "line": "",
+   "scene": "menurunkan kotak, lega",
+   "set": "street",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 15.0,
+   "end": 19.0,
+   "line": "",
+   "scene": "close-up reaksi, rack focus",
+   "set": "street",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  }
+ ]
+}

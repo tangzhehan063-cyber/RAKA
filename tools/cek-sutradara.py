@@ -2,12 +2,16 @@
 """Cek sutradara RAKA: ritme, transisi, kamera, waktu baca, suara, palet, animasi (tanpa render).
 Dibaca dari studio/projects/<slug>-shorts: story/shots.json, timeline/words.json, config.json, scenes/shots/*.js.
 Aturan: .claude/skills/sutradara/SKILL.md (angka di brand/sutradara.md, palet di brand/palet-emosi.md).
-Pakai: python3 tools/cek-sutradara.py <slug>      (slug tanpa akhiran -shorts; keluar 1 bila ada GAGAL)
+Pakai: python3 tools/cek-sutradara.py <slug> [--film]   (slug tanpa akhiran -shorts; keluar 1 bila ada GAGAL)
+  --film : mode film pendek (WORKFLOW.md): hook >4 dtk dan >3 palet jadi SARAN (bukan GAGAL), bagian 8 GERAK ikut diperiksa ketat
+           (determinisme = GAGAL; story/motion.md wajib). Tanpa --film perilaku lama tidak berubah; bagian 8 hanya SARAN/info.
 Bentuk gambar tidak diautomasi (engine 2D canvas prosedural): nilai lewat contact sheet + tools/cek-visual.py."""
 import colorsys, collections, glob, json, pathlib, re, statistics, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-slug = sys.argv[1] if len(sys.argv) > 1 else sys.exit(__doc__)
+_args = [a for a in sys.argv[1:] if not a.startswith("--")]
+FILM = "--film" in sys.argv
+slug = _args[0] if _args else sys.exit(__doc__)
 P = ROOT / "studio/projects" / f"{slug}-shorts"
 if not P.exists():
     sys.exit(f"tidak ada {P}")
@@ -33,7 +37,8 @@ durs = [s["end"] - s["start"] for s in shots]
 mean = statistics.mean(durs); cv = statistics.pstdev(durs) / mean
 out.append(f"\n1. RITME ({len(shots)} shot, rata {f1(mean)} dtk, total {f1(END)} dtk)")
 out.append("  " + " | ".join(f"{s['id']} {f1(d)}" for s, d in zip(shots, durs)))
-if durs[0] > 4: bad(f"hook terlalu panjang: {f1(durs[0])} dtk (>4); frame 0 sudah hook, jawaban paling cepat di tengah")
+if durs[0] > 4 and FILM: hm(f"shot pembuka {f1(durs[0])} dtk (>4); film boleh membuka pelan, pastikan frame 0 sudah menarik")
+elif durs[0] > 4: bad(f"hook terlalu panjang: {f1(durs[0])} dtk (>4); frame 0 sudah hook, jawaban paling cepat di tengah")
 else: ok(f"hook {f1(durs[0])} dtk (≤4)")
 ok(f"variasi tempo CV {cv:.2f} (≥0,25)") if cv >= 0.25 else hm(f"tempo terlalu rata (CV {cv:.2f}); tambah 1 shot cepat ≤2,5 dtk dan 1 napas ≥5 dtk")
 fast = [s["id"] for s, d in zip(shots, durs) if d <= 2.5]; breath = [s["id"] for s, d in zip(shots, durs) if d >= 5]
@@ -108,7 +113,8 @@ styles = [s.get("style") or cfg.get("style") for s in shots]; sc = collections.C
 out.append("  " + ", ".join(f"{k} {v}" for k, v in sc.most_common()))
 has_board = any("board" in (s.get("set") or "") or "papan" in (s.get("scene") or "").lower() for s in shots)
 lim = 3 if has_board else 2
-if len(sc) > 3: bad(f"{len(sc)} palet (>3); maksimal 2, 3 bila ada adegan riset/papan")
+if len(sc) > 3 and FILM: hm(f"{len(sc)} palet; film satu dunia visual lebih koheren (ubah hanya dengan alasan cerita)")
+elif len(sc) > 3: bad(f"{len(sc)} palet (>3); maksimal 2, 3 bila ada adegan riset/papan")
 elif len(sc) > lim: hm(f"{len(sc)} palet tanpa adegan riset/papan (maks 2)")
 else: ok(f"{len(sc)} palet (≤{lim})")
 if sc.get("emerald", 0) / len(shots) > 0.5: hm("emerald dipakai > 50% shot; hanya untuk teknologi/peringatan, bukan default")
@@ -127,6 +133,27 @@ hm(f"easing linear {lin}× (hanya putaran/progress)") if lin > 4 else ok(f"easin
 anti = len(re.findall(r"overshoot|back\(|antisip", code, re.I))
 ok(f"penanda antisipasi/overshoot {anti}×") if anti else hm("tidak ada antisipasi/overshoot; angka/stempel: antisipasi 3 frame, skala 1,0→1,08→1,0 selama 6 frame")
 out.append("  info  bentuk gambar tidak diautomasi di raka; nilai di contact sheet (`produksi.sh sheet`) + `python3 tools/cek-visual.py frame <still...>`")
+
+
+# ---------- 8. gerak (indikator teknis dari kode; kualitas acting tetap dinilai dengan mata) ----------
+out.append("\n8. GERAK (indikator kode; skill motion-intelligence)")
+bad8 = bad if FILM else hm
+nondet = sorted(set(re.findall(r"Math\.random|Date\.now|performance\.now|new Date\(", code)))
+bad8(f"tidak deterministik: {', '.join(nondet)} (pakai rng(seed)/noise/waktu t)") if nondet else ok("tanpa Math.random/Date.now (determinis)")
+curves = sorted({m for m in re.findall(r"ease\.(linear|in|out|inOut|sine|outBack|outElastic)\b", code)})
+ok(f"{len(curves)} jenis kurva easing: {', '.join(curves)}") if len(curves) >= 3 else hm(f"hanya {len(curves)} jenis kurva ({', '.join(curves) or '-'}); gerak berbeda niat butuh kurva berbeda")
+damp = len(re.findall(r"Math\.exp\(\s*-", code)); over = len(re.findall(r"outBack|outElastic|overshoot|1\.[01]\d*\s*\]", code))
+ok(f"pantulan/peredaman (follow-through) {damp}×, overshoot {over}×") if damp or over else hm("tidak ada pantulan teredam/overshoot; ada gerak yang perlu follow-through? (tidak wajib di tiap adegan)")
+lagc = len(re.findall(r"(?:T|t)\s*-\s*0\.\d+|\blag\w*|\bdelay\w*|\bfollow\w*", code, re.I))
+ok(f"penanda jeda/ikut (kamera atau bagian tubuh) {lagc}×") if lagc else hm("tidak ada penanda jeda/ikut; kamera yang mengikuti tokoh biasanya terlambat sesaat")
+posekeys = len(re.findall(r"posesAt\(|blendPose\(|mixVal\(|\bB\(\s*POSES|walkPose\(|key\(", code))
+ok(f"kunci pose/waktu {posekeys}×") if posekeys >= 3 else hm("sedikit kunci pose/waktu (<3); tokoh mungkin hanya bernapas")
+rack = bool(re.search(r"blurLayer\([^,]+,\s*[^,]*(lerp|ease|prog|key|bg|fg|blur)", code, re.I))
+ok("blurLayer dengan nilai berubah (rack focus/DOF dinamis)") if rack else out.append("  info  rack focus tidak terdeteksi (opsional)")
+spec = (P / "story/motion.md").exists()
+if FILM: ok("story/motion.md ada") if spec else bad("story/motion.md tidak ada (niat gerak, bobot, kamera, tahan per shot; lihat templates/film-bible.md)")
+elif not spec: out.append("  info  story/motion.md tidak ada (hanya wajib di mode --film)")
+out.append("  info  TIDAK diautomasi: kualitas acting, bobot terbaca, tahan yang bermakna, kontinuitas kostum/arah, motivasi kamera. Nilai di contact sheet + QC konten film (templates/qc-film.md)")
 
 print(f"CEK SUTRADARA RAKA · {slug} · {f1(END)} dtk · {cfg.get('fps', 24)} fps")
 print("\n".join(out))

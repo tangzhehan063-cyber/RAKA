@@ -2,7 +2,7 @@
 
 > Dipindah dari CLAUDE.md lama (23 Nov 2026) supaya CLAUDE.md ringkas. Isi aturan user tetap berlaku. Bagian yang bertentangan dengan strategi v2 sudah ditandai **[DIGANTI v2]**: alur wajib 7 langkah digantikan `WORKFLOW.md`; 'loop wajib', 'ending harus beres', 'niche hanya self-improvement', 'kalimat tanda tangan' tidak lagi wajib (`KEPUTUSAN.md` 23 Nov).
 
-## Alur wajib setiap video [DIGANTI v2: lihat WORKFLOW.md; poin VO/timestamp/QC/caption/cover di bawah tetap berlaku]
+## Alur wajib setiap video [DIGANTI v2: lihat `WORKFLOW.md` (film) atau `archive/old-workflows/WORKFLOW-explainer-v2.md`; poin VO/timestamp/QC/caption/cover di bawah tetap berlaku]
 1. **Naskah:** ide lewat ScriptForge (`prompts/ScriptForge.pdf`: niche, 10 ide); **struktur naskah ikut framework v2** di `brand/dna-video.md` §2 + `brand/kerangka-cerita.md` (tokoh beraksi, ending = perubahan nyata). Riset: 1 studi utama + 1 pendukung. Jangan mengarang statistik; sebut sumber dan kata "median"/"perkiraan" bila perlu.
 2. **Voiceover (pilih mesin dulu):** **sebelum membuat VO final, SELALU tanya user: pakai Gemini TTS atau ElevenLabs?** (AskUserQuestion; jangan pilih sendiri, jangan panggil ElevenLabs sebelum dijawab). **Aturan baru (user 23 Nov, menggantikan "berhenti sampai pemilihan mesin"):** bila user memilih **Gemini TTS**, Claude LANGSUNG membuat suaranya sendiri lewat API (`python3 tools/gemini_tts.py`; suara bawaan Charon, model `gemini-3.1-flash-tts-preview` bila `2.5-flash-tts` kena kuota 429) dan lanjut produksi tanpa menunggu user mengirim WAV. User tetap boleh minta ganti suara/gaya baca atau kirim WAV sendiri. Bila memilih ElevenLabs, ikuti "Aturan hemat ElevenLabs".
    - **Gemini TTS**: `naskah/<slug>.txt` → workflow GitHub Actions "Gemini TTS" atau `python3 tools/gemini_tts.py` (setup API sama dengan Channel-Penjelasan) → `audio/<slug>.wav`. Timestamp: `python3 tools/align_teks.py audio/<slug>.wav naskah/<slug>.txt <words.json>`, lalu `scribe_to_timeline.py`.
@@ -38,7 +38,7 @@
 - **Zona aman 9:16 (wajib):** caption & teks penting tidak boleh di bawah y>1480 (nama/deskripsi/nav), tidak di kanan x>880 pada y 860–1560 (tombol like/komen/share), tidak di atas y<150 (header). **Sumber angka tunggal: `tools/safezone.py`** (angka komposit dari panduan pihak ketiga, bukan spesifikasi resmi platform; ubah di skrip itu saja). **Posisi CC baku (ACC user 9 Nov, jangan diubah): sedikit di bawah tengah, pusat y=1344 (0,70 H), x=475, lebar maks 0,74 W, maks 3 kata** = default engine, jadi `captionStyle` tidak perlu diisi di config; badge pojok kanan atas di x≈930, y≈280.
 - Versi panjang: 16:9, 1080p, caption off.
 - Protagonis: stickman "kamu" dengan satu item merah-oranye `#d64a33` (maskot); nama boleh baru tiap video. Mulai proyek dengan menyalin `studio/library/` (cast + set kamar & jalan); buat set baru bila topik membutuhkan, gaya tetap sama.
-- Niche: [DIGANTI v2] pilar & batas topik di `brand/strategi-channel.md`; konfirmasi bila topik di luar batas.
+- Niche: [DIGANTI v2] pilar & batas topik di `archive/explainer/brand/strategi-channel.md`; konfirmasi bila topik di luar batas.
 
 ## Penyimpanan hasil video (aturan user 11 Nov, berlaku untuk video berikutnya)
 - **Hasil setiap video disimpan di Google Drive**: folder `RAKA` (id `1lErd-CVqlWZdbEVI5iPV3tQokyGWmWx9`) → subfolder `NN - <Judul>` berisi cover, voiceover, dan caption.
