@@ -7,6 +7,14 @@
 - Belum diuji: audio film, shot 3D `T.dolly`, film penuh 60-90 dtk. Kandidat engine/alat: `brand/film-pendek.md` G.
 - Pekerjaan film Tukang Parkir (belum di-commit, tidak masuk PR ini) ada di working tree sesi sebelumnya; user minta tidak di-push.
 
+## Film pendek "Tukang Parkir yang Hafal Semua Motor" (2 Des 2026), KOMIK BERGERAK (webtoon), RENDER FINAL SELESAI, 88,0 dtk, belum cover/caption/Drive
+- Arah baru dari user (2 Des, dicatat di `KEPUTUSAN.md`): film animasi pendek studi tokoh, fiksi murni (tanpa riset/G2), narator tenang, library GrowKaz penuh. Naskah `naskah/tukang-parkir.md` (187 kata, 3 babak, G3 di-ACC). VO Gemini Charon (model `gemini-2.5-flash-preview-tts`, karena `gemini-3.1-flash` menjawab "respons tanpa audio"), atempo 1,1: 88,0 dtk.
+- Format visual berganti 3 kali atas arahan user: sinematik (kode di `scenes/shots/_film_sinematik.js`, tidak dipakai, termasuk 2 shot 3D), lalu KOMIK BERGERAK (dipakai): satu strip webtoon vertikal digambar ulang dari waktu global di tiap shot (`scenes/shots/02_komik.js`), panel muncul satu per satu mengikuti VO, bubble manga, kotak narasi, onomatopoeia, screentone. 25 shot (batas = awal baris panel, kontinu).
+- Palet: `komikMalam` (pilihan user). QC teknis: -13,7 LUFS, true peak -1,4 dBTP, 0 GAGAL. MP4 26,9 MB di `studio/projects/tukang-parkir-shorts/out/` (tidak di git; melewati batas ~3,1 MB konektor Drive, unggah manual).
+- Percobaan "peta 4 bagian + jalur film" (usulan user dari tabel luar) DIBATALKAN user (angin lalu); tidak ada jejaknya di `naskah-engine.md`/`WORKFLOW.md`.
+- Sisa: cover (panel komik halaman pembuka, tanpa nomor), caption (menyebut tokoh dan peristiwa fiktif), Drive, UKUR 24-48 jam. Belum di-commit: kode adegan film, `story/shots.tsv`, config, STATUS ini.
+- Pelajaran: (1) strip webtoon kontinu = gambar strip yang sama di tiap shot dari `info.shot.start + t`; batas shot jadi tak terlihat. (2) Render film 88 dtk ±2 menit (komik 25 shot). (3) 3D `figure3D` + `windowPane` di 9:16 butuh fov ±62 dan radius ±14, kalau tidak hanya sepotong fasad terlihat. (4) Model TTS 3.1-flash kadang tanpa audio; fallback 2.5-flash.
+
 ## Video "Masuk Kamar, Lupa Mau Ngapain" (1-2 Des 2026), RENDER FINAL SELESAI, 59,2 dtk, belum cover/caption/Drive
 - Topik dari user (pilar 3 Memory & Perception, dari daftar ide sisa). Format Potong di Puncak (TERPUTUS di "Mau ngambil apa tadi?", LANJUT di "Dimas nutup kulkas"). Lensa 5S diuji ketiga kali. Opening BARU: insert dua kaki melewati ambang pintu (KAMAR/DAPUR), tanpa teks besar.
 - Riset `riset/lupa-di-pintu.md`: efek pintu (Radvansky, Krawietz & Tamplin 2011, QJEP) dengan BUKTI CAMPUR: McFadyen dkk. 2021 (BMC Psychology) tidak menemukan efek keseluruhan. Twist: di satu eksperimen, kembali ke ruangan awal tidak memulihkan ingatan (via sekunder). Yang diukur ingatan benda, bukan persis lupa niat. Semua via sekunder, abstrak belum dibuka; VO tanpa angka. Dimas dan kisah fiktif.
