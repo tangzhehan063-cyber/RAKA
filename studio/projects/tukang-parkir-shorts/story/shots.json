@@ -1,0 +1,689 @@
+{
+ "title": "Tukang Parkir yang Hafal Semua Motor (komik bergerak)",
+ "duration": 88.0,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 3.6,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16.0
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s02",
+   "start": 3.6,
+   "end": 9.8,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -16.0
+    },
+    {
+     "at": 3.0,
+     "name": "pop",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s03",
+   "start": 9.8,
+   "end": 13.0,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s04",
+   "start": 13.0,
+   "end": 18.3,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -16.0
+    },
+    {
+     "at": 3.3,
+     "name": "pop",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s05",
+   "start": 18.3,
+   "end": 21.9,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "kick",
+     "gain": -14.0
+    },
+    {
+     "at": 1.7,
+     "name": "kick",
+     "gain": -14.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s06",
+   "start": 21.9,
+   "end": 26.0,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -16.0
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s07",
+   "start": 26.0,
+   "end": 29.5,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -16.0
+    },
+    {
+     "at": 1.0,
+     "name": "tick",
+     "gain": -16.0
+    },
+    {
+     "at": 1.8,
+     "name": "tick",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s08",
+   "start": 29.5,
+   "end": 33.9,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s09",
+   "start": 33.9,
+   "end": 36.2,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -16.0
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s10",
+   "start": 36.2,
+   "end": 40.3,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.8,
+     "name": "hit",
+     "gain": -12.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s11",
+   "start": 40.3,
+   "end": 44.2,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "clock",
+     "gain": -18.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s12",
+   "start": 44.2,
+   "end": 49.3,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16.0
+    },
+    {
+     "at": 2.7,
+     "name": "tick",
+     "gain": -16.0
+    },
+    {
+     "at": 4.0,
+     "name": "flash",
+     "gain": -14.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s13",
+   "start": 49.3,
+   "end": 51.1,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "thunder",
+     "gain": -22.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s14",
+   "start": 51.1,
+   "end": 53.9,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s15",
+   "start": 53.9,
+   "end": 57.5,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16.0
+    },
+    {
+     "at": 2.2,
+     "name": "heartbeat",
+     "gain": -18.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s16",
+   "start": 57.5,
+   "end": 60.8,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "carpass",
+     "gain": -14.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s17",
+   "start": 60.8,
+   "end": 64.3,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "footstep",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s18",
+   "start": 64.3,
+   "end": 68.9,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s19",
+   "start": 68.9,
+   "end": 73.2,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s20",
+   "start": 73.2,
+   "end": 76.4,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -16.0
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s21",
+   "start": 76.4,
+   "end": 77.6,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s22",
+   "start": 77.6,
+   "end": 78.9,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -12.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s23",
+   "start": 78.9,
+   "end": 80.2,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -26.0
+   }
+  },
+  {
+   "id": "s24",
+   "start": 80.2,
+   "end": 83.7,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -16.0
+    },
+    {
+     "at": 2.2,
+     "name": "footstep",
+     "gain": -16.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -34.0
+   }
+  },
+  {
+   "id": "s25",
+   "start": 83.7,
+   "end": 88.0,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -18.0
+    }
+   ],
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -34.0
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 40.2,
+   "mood": "calm",
+   "intensity": 0.22
+  },
+  {
+   "start": 40.2,
+   "end": 77.2,
+   "mood": "sad",
+   "intensity": 0.25
+  },
+  {
+   "start": 78.9,
+   "end": 88.0,
+   "mood": "hopeful",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}
