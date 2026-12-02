@@ -1,5 +1,13 @@
 # STATUS (baca ini dulu, lalu ikuti `WORKFLOW.md`)
 
+## Video "Masuk Kamar, Lupa Mau Ngapain" (1-2 Des 2026), RENDER FINAL SELESAI, 59,2 dtk, belum cover/caption/Drive
+- Topik dari user (pilar 3 Memory & Perception, dari daftar ide sisa). Format Potong di Puncak (TERPUTUS di "Mau ngambil apa tadi?", LANJUT di "Dimas nutup kulkas"). Lensa 5S diuji ketiga kali. Opening BARU: insert dua kaki melewati ambang pintu (KAMAR/DAPUR), tanpa teks besar.
+- Riset `riset/lupa-di-pintu.md`: efek pintu (Radvansky, Krawietz & Tamplin 2011, QJEP) dengan BUKTI CAMPUR: McFadyen dkk. 2021 (BMC Psychology) tidak menemukan efek keseluruhan. Twist: di satu eksperimen, kembali ke ruangan awal tidak memulihkan ingatan (via sekunder). Yang diukur ingatan benda, bukan persis lupa niat. Semua via sekunder, abstrak belum dibuka; VO tanpa angka. Dimas dan kisah fiktif.
+- Suara: Gemini Charon (model `gemini-3.1-flash-tts-preview`; kuota sudah pulih), tanpa atempo, hening 2,5 dtk @10,95. Mentah 56,6 dtk, total 59,2 dtk.
+- Hasil: 59,20 dtk, 20 shot, style `komikMalam` (pilihan user), -15,0 LUFS (batas bawah toleransi), true peak -1,3 dBTP, QC teknis 0 GAGAL. MP4 7,4 MB di `studio/projects/lupa-di-pintu-shorts/out/` (tidak di git).
+- Sisa: cover, caption <=150 karakter + komentar pertama (humanizer), Drive (MP4 melewati batas konektor ~3,1 MB; unggah manual), arsip, UKUR 24-48 jam terhadap #17-#23, Chat Duluan, dan QRIS (uji lensa 5S dan variasi opening).
+- Pelajaran: (1) shot ber-akhiran huruf (`s01b`, `s05b`) tidak tampil di `safe.png`. (2) Warna judul di atas latar gelap (komikMalam) harus `c.paper`, bukan INK. (3) Kuota Gemini TTS pulih setelah beberapa jam; tidak perlu atempo bila mentah sudah ~2,3 kata/dtk.
+
 ## Video "Bayar QRIS Nggak Kerasa" (1 Des 2026), RENDER FINAL + cover + caption SELESAI, 62,3 dtk, Drive (kecuali MP4)
 - Topik dari user (dipilih dari 3 ide sisa): Decisions & Money. Format Potong di Puncak (TERPUTUS di "Satu baris bikin dia diem", LANJUT di "Sari baca barisnya lagi"). Lensa 5S diuji kedua kali. Opening BARU: struk kecil menumpuk + bunyi bip, tanpa tokoh dan tanpa teks besar.
 - Riset `riset/qris-nggak-kerasa.md`: BUKTI CAMPUR menjadi inti ("populer, tapi belum pasti"). Prelec & Simester 2001 (kartu: mau bayar lebih), Schomburgk, Belli & Hoffmann 2024 (meta-analisis, efek kecil dan melemah), Liu & Dewitte 2021 (replikasi gagal), preprint arXiv (rasa sakit membayar bukan mediator), survei QRIS Gen Z Makassar (korelasional). Semua via sekunder; jurnal pemasaran tidak ada di PubMed. Eksperimen QRIS spesifik tidak ditemukan. VO tanpa angka. Sari, kisah, harga struk fiktif.
