@@ -1,0 +1,484 @@
+{
+ "title": "Masuk Kamar, Lupa Mau Ngapain",
+ "duration": 59.2,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.6,
+   "line": "Dimas jalan dari kamar ke dapur",
+   "scene": "insert kaki melewati ambang pintu",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12.0
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -12.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s01b",
+   "start": 2.6,
+   "end": 4.6,
+   "line": "Tiga langkah. Satu pintu",
+   "scene": "tiga jejak kaki dan bingkai pintu",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -12.0
+    },
+    {
+     "at": 0.55,
+     "name": "pop",
+     "gain": -12.0
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -12.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 4.6,
+   "end": 7.6,
+   "line": "Di depan kulkas buka pintunya lebar-lebar",
+   "scene": "Dimas, kulkas terbuka, cahaya",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.7,
+     "name": "swish",
+     "gain": -14.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 7.6,
+   "end": 9.5,
+   "line": "Terus diam",
+   "scene": "bigFace Dimas bingung",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 9.5,
+   "end": 14.3,
+   "line": "Mau ngambil apa tadi",
+   "scene": "FREEZE, TERPUTUS, hening",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.45,
+     "name": "impact",
+     "gain": -10.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 14.3,
+   "end": 17.4,
+   "line": "Ada eksperimen yang ngebandingin dua hal",
+   "scene": "EKSPERIMEN, dua jalur kosong",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -14.0
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -14.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05b",
+   "start": 17.4,
+   "end": 20.6,
+   "line": "jalan lewat pintu atau jalan sama jauh di satu ruangan",
+   "scene": "dua tokoh berjalan",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14.0
+    },
+    {
+     "at": 1.7,
+     "name": "pop",
+     "gain": -14.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 20.6,
+   "end": 25.3,
+   "line": "Setelah lewat pintu ingatan cenderung lebih buruk",
+   "scene": "dua batang ingatan",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14.0
+    },
+    {
+     "at": 3.0,
+     "name": "hit",
+     "gain": -10.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 25.3,
+   "end": 29.0,
+   "line": "Penjelasannya pintu tanda ganti adegan",
+   "scene": "bingkai film ganti adegan",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 29.0,
+   "end": 32.0,
+   "line": "Orang bilang balik ke ruangan awal bikin ingat",
+   "scene": "panah balik, bubble ingat",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14.0
+    },
+    {
+     "at": 2.1,
+     "name": "pop",
+     "gain": -14.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s09",
+   "start": 32.0,
+   "end": 34.1,
+   "line": "Di salah satu eksperimen nggak",
+   "scene": "stempel SATU EKSPERIMEN tetap lupa",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "hit",
+     "gain": -10.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s10",
+   "start": 34.1,
+   "end": 35.9,
+   "line": "Tapi buktinya campur",
+   "scene": "stempel BUKTI CAMPUR",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -10.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s11",
+   "start": 35.9,
+   "end": 39.4,
+   "line": "Percobaan lain nggak nemuin efek pintu",
+   "scene": "batang sama tinggi",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14.0
+    },
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -14.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s12",
+   "start": 39.4,
+   "end": 44.7,
+   "line": "Satu catatan yang diukur ingatan benda",
+   "scene": "dua kartu catatan",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14.0
+    },
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -14.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s13",
+   "start": 44.7,
+   "end": 46.4,
+   "line": "Dimas nutup kulkas",
+   "scene": "LANJUT, kulkas menutup",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -14.0
+    },
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -14.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s14",
+   "start": 46.4,
+   "end": 49.0,
+   "line": "Matanya jatuh ke gelas kosong di meja",
+   "scene": "gelas kosong bercahaya",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s15",
+   "start": 49.0,
+   "end": 51.6,
+   "line": "Air. Dia mau ambil air",
+   "scene": "bigFace Dimas lampu ide",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -14.0
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -14.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s16",
+   "start": 51.6,
+   "end": 53.9,
+   "line": "Dia nggak tahu gara-gara pintu atau bukan",
+   "scene": "Dimas angkat bahu, tanda tanya",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s17",
+   "start": 53.9,
+   "end": 56.4,
+   "line": "Yang dia tahu gelasnya sekarang di tangan",
+   "scene": "Dimas memegang gelas",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14.0
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s18",
+   "start": 56.4,
+   "end": 59.2,
+   "line": "Pintu kulkasnya masih kebuka",
+   "scene": "kulkas terbuka bercahaya, kembali ke pintu",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14.0
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 10.9,
+   "mood": "mystery",
+   "intensity": 0.25
+  },
+  {
+   "start": 13.9,
+   "end": 44.7,
+   "mood": "calm",
+   "intensity": 0.25
+  },
+  {
+   "start": 44.7,
+   "end": 59.2,
+   "mood": "hopeful",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}

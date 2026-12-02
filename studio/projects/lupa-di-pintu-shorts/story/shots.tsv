@@ -1,0 +1,23 @@
+# id	start	end	set	transisi	sfx	amb	line | scene
+@title Masuk Kamar, Lupa Mau Ngapain
+@music 0-10.9 mystery 0.25; 13.9-44.7 calm 0.25; 44.7-59.2 hopeful 0.3
+s01	0.0	2.6	komik	cut	0.3 pop -12; 1.0 pop -12	-	Dimas jalan dari kamar ke dapur | insert kaki melewati ambang pintu
+s01b	2.6	4.6	komik	cut	0.15 pop -12; 0.55 pop -12; 1.0 pop -12	-	Tiga langkah. Satu pintu | tiga jejak kaki dan bingkai pintu
+s02	4.6	7.6	komik	cut	0.7 swish -14	-	Di depan kulkas buka pintunya lebar-lebar | Dimas, kulkas terbuka, cahaya
+s03	7.6	9.5	komik	cut	0.3 pop -14	-	Terus diam | bigFace Dimas bingung
+s04	9.5	14.3	komik	cut	1.45 impact -10	-	Mau ngambil apa tadi | FREEZE, TERPUTUS, hening
+s05	14.3	17.4	komik	whip	0.1 swish -14; 1.4 pop -14	-	Ada eksperimen yang ngebandingin dua hal | EKSPERIMEN, dua jalur kosong
+s05b	17.4	20.6	komik	cut	0.4 pop -14; 1.7 pop -14	-	jalan lewat pintu atau jalan sama jauh di satu ruangan | dua tokoh berjalan
+s06	20.6	25.3	komik	cut	0.3 pop -14; 3.0 hit -10	-	Setelah lewat pintu ingatan cenderung lebih buruk | dua batang ingatan
+s07	25.3	29.0	komik	cut	0.3 pop -14	-	Penjelasannya pintu tanda ganti adegan | bingkai film ganti adegan
+s08	29.0	32.0	komik	cut	0.3 pop -14; 2.1 pop -14	-	Orang bilang balik ke ruangan awal bikin ingat | panah balik, bubble ingat
+s09	32.0	34.1	komik	cut	0.3 hit -10	-	Di salah satu eksperimen nggak | stempel SATU EKSPERIMEN tetap lupa
+s10	34.1	35.9	komik	cut	0.2 hit -10	-	Tapi buktinya campur | stempel BUKTI CAMPUR
+s11	35.9	39.4	komik	cut	0.3 pop -14; 2.2 pop -14	-	Percobaan lain nggak nemuin efek pintu | batang sama tinggi
+s12	39.4	44.7	komik	cut	0.3 pop -14; 2.2 pop -14	-	Satu catatan yang diukur ingatan benda | dua kartu catatan
+s13	44.7	46.4	komik	whip	0.1 swish -14; 0.8 pop -14	-	Dimas nutup kulkas | LANJUT, kulkas menutup
+s14	46.4	49.0	komik	cut	0.4 pop -14	-	Matanya jatuh ke gelas kosong di meja | gelas kosong bercahaya
+s15	49.0	51.6	komik	cut	0.2 pop -14; 1.0 pop -14	-	Air. Dia mau ambil air | bigFace Dimas lampu ide
+s16	51.6	53.9	komik	cut	0.3 pop -14	-	Dia nggak tahu gara-gara pintu atau bukan | Dimas angkat bahu, tanda tanya
+s17	53.9	56.4	komik	cut	0.4 pop -14	-	Yang dia tahu gelasnya sekarang di tangan | Dimas memegang gelas
+s18	56.4	59.2	komik	cut	0.5 pop -14	-	Pintu kulkasnya masih kebuka | kulkas terbuka bercahaya, kembali ke pintu

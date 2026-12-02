@@ -5,6 +5,8 @@
 ## 13 pertanyaan per naskah
 1 Opening cukup kuat? 2 Penonton paham situasinya? 3 Ada curiosity gap? 4 Ada informasi baru? 5 Bagian terlalu lambat? 6 Kalimat yang bisa dihapus? 7 Penjelasan datang terlalu cepat (sebelum rasa ingin tahu terbentuk)? 8 Payoff sepadan dengan hook? 9 Visual terus berkembang? 10 Ada informasi tidak penting? 11 Terasa seperti kuliah? 12 Ending terlalu panjang? 13 Ada alasan menonton sampai akhir?
 
+Tambahan uji (1 Des 2026): sambungan antar kalimat/shot harus "tapi/jadi", bukan "lalu"; detail yang ditanam harus dibayar (`brand/kerangka-5s.md`).
+
 ## Retention map (contoh, bukan template universal)
 | Segmen | Fungsi | Risiko drop (1 rendah – 5 tinggi) | Mengapa | Perbaikan |
 |---|---|---|---|---|

@@ -32,6 +32,9 @@ Uji hook: (1) dipahami dalam 1–2 dtk, (2) konkret, (3) memunculkan pertanyaan,
 3. **Direct/punchy:** vonis di awal, 3–4 fakta cepat, selesai.
 Tulis ketiganya singkat (hook + garis besar + 1 paragraf VO contoh), pilih satu dan jelaskan alasan (retensi, kecocokan visual, kejujuran bukti). Hanya versi terpilih yang dikembangkan penuh.
 
+## Lensa 5S (uji coba, 1 Des 2026)
+Setelah hook dipilih dan draf jadi, jalankan uji Stop/Stay/Feel/Finish/Send (`brand/kerangka-5s.md`). Hanya lensa pemeriksa; bukan kerangka pengganti dan bukan gerbang baru.
+
 ## Durasi
 Default short-form 25–45 dtk (±2,5–3 kata/dtk bahasa lisan Indonesia ≈ 65–130 kata). Pendek/panjang boleh bila topik meminta. Data internal: video 2:10–2:37 tidak menang; vonis + pendek menang (#12, #17 belum ada data).
 
