@@ -1,46 +1,39 @@
-# RAKA: channel stickman "penjelas perilaku sehari-hari"
+# RAKA: sistem produksi film animasi pendek
 
-Repo ini hanya untuk channel stickman RAKA. Channel pengetahuan ("fakta rumah", editorial 3D) ada di repo **`tangzhehan063-cyber/Channel-Penjelasan`**; jangan campur gaya. Komunikasi dengan user: **Bahasa Indonesia**.
+Repo ini hanya untuk RAKA. Fokus sejak 2 Des 2026: **film animasi pendek** (cerita, tokoh, ekspresi, sinematografi, animasi, suara) di engine **GrowKaz** (`studio/`). Video penjelas ("Explainer") **bukan lagi alur aktif**; arsipnya di `archive/`. Channel pengetahuan 3D ada di repo `tangzhehan063-cyber/Channel-Penjelasan`; jangan campur gaya. Komunikasi dengan user: **Bahasa Indonesia**.
 
-## Identitas
-Positioning v2 (23 Nov 2026): "hal yang kita lakukan, pikirkan, rasakan, dan alami sehari-hari ternyata punya penjelasan yang menarik." 6 pilar (Brain & Habits, Social, Memory & Perception, Decisions & Money, Work & Modern Life, Human Behavior). Bukan akun motivasi generik. Detail: `brand/strategi-channel.md`.
+## Hierarki instruksi (bila bentrok, yang atas menang)
+1. `KEPUTUSAN.md` (keputusan user)  2. `CLAUDE.md` (ini)  3. `WORKFLOW.md` (alur film + gerbang)  4. `brand/film-pendek.md` (pedoman komponen + dukungan engine), `brand/growkaz/` (referensi engine)  5. skill di `.claude/skills/`  6. dokumen `brand/` lain (hanya bila dirujuk oleh 3-5; yang berbanner "penjelas lama" bukan syarat film).
 
 ## Masuk di sini
-1. **Awal sesi:** baca `STATUS.md` dan `WORKFLOW.md` (STEP 0–18). `git fetch origin`, merge cabang `claude/*` yang belum masuk. Container baru: `tools/produksi.sh setup`.
-2. Kerjakan video dengan `WORKFLOW.md` + `tools/produksi.sh`; perbarui `STATUS.md` setiap ada kemajuan.
+1. Baca `STATUS.md` dan `WORKFLOW.md`. `git fetch origin`; merge cabang `claude/*` yang belum masuk. Container baru: `tools/produksi.sh setup`.
+2. Kerjakan film dengan `WORKFLOW.md` + `tools/produksi.sh`; perbarui `STATUS.md` setiap ada kemajuan.
 
-## Batas keras (tidak boleh dilanggar)
-- Riset bersumber: tanpa studi/DOI/angka karangan; korelasi ≠ sebab; bukti campur ditulis campur (`brand/riset.md`).
-- Tanpa AI image/video generation, tanpa API AI visual baru, tanpa provider baru. Visual dibuat dengan kode (engine GrowKaz `studio/`, Remotion/Three.js di `remotion-3d/`).
-- VO: **tanya user Gemini TTS atau ElevenLabs sebelum membuat VO final**; Gemini dibuat Claude sendiri; ElevenLabs 1 take, hanya naskah final (`brand/aturan-operasional.md`). Tanpa `[whispering]`.
-- Teks publik (naskah, caption, judul, komentar) lewat skill `anthropic-skills:humanizer`. Caption TikTok ≤150 karakter total.
-- Zona aman 9:16 dan posisi caption baku: `tools/safezone.py` (jangan diubah per video).
-- Jangan menyentuh secrets/`.env`. Hasil video (MP4/MP3/PNG) di Google Drive, bukan di GitHub.
-- **Commit/push/PR hanya dengan izin user.** Pengecualian lama: setelah video selesai atas permintaan user, PR ke `main` lalu merge sendiri (`KEPUTUSAN.md` 16 Nov).
-- Engine tetap GrowKaz; jangan mengganti arsitektur tanpa benchmark dan alasan teknis. Patch engine yang ada (lihat `brand/aturan-operasional.md`) jangan ditimpa.
+## Batas keras
+- **Tanpa AI image/video generation**, tanpa API AI visual baru, tanpa provider baru. Semua visual dengan kode (GrowKaz; Remotion/Three.js di `remotion-3d/` bila perlu).
+- **Engine tetap GrowKaz**; tidak mengganti arsitektur atau menambah dependency tanpa benchmark dan alasan teknis. Patch engine yang ada (`brand/aturan-operasional.md`) jangan ditimpa. Tidak ada engine baru.
+- **Suara:** tanya user **Gemini TTS atau ElevenLabs** sebelum VO final; Gemini dibuat Claude sendiri; ElevenLabs 1 take, hanya naskah final. Tanpa `[whispering]`. (Edge TTS hanya pengecualian yang disetujui user, `KEPUTUSAN.md`.)
+- Teks publik (naskah, caption, judul, komentar) lewat skill `anthropic-skills:humanizer`. Caption TikTok ≤150 karakter.
+- Fiksi tidak menyatakan klaim fakta; bila film memuat fakta, sumbernya tertulis, tanpa studi/angka karangan.
+- Zona aman 9:16 dan caption baku: `tools/safezone.py` (jangan diubah per film). **Tanpa nomor episode** di video, cover, judul, caption.
+- Jangan menyentuh secrets/`.env`. Hasil (MP4/MP3/PNG) di Google Drive, bukan GitHub.
+- **Commit/push/PR hanya dengan izin user** (pengecualian: tugas yang menyebut PR secara eksplisit).
+- Render dari `studio/` dengan `CHROMIUM_PATH=/opt/pw-browsers/chromium`. Jangan render final sebelum G3 dan G5, kecuali user minta mode autonomous.
 
-## Gerbang persetujuan user
-G1 topik · G2 angle riset · G3 naskah final · G4 suara (+ storyboard/palet bila arah berubah) · G5 contact sheet sebelum render final. Tahap teknis lain jalan sendiri. Jangan render final sebelum G3 dan G5, kecuali user meminta mode autonomous.
+## Gerbang persetujuan (hanya keputusan penting)
+**G1** konsep dan arah (cerita + genre + visual) · **G2** naskah/dialog final · **G3** suara (mesin + hasil) dan palet · **G4** contact sheet/animatic sebelum render final · **G5** hasil akhir + paket publish. Detail di `WORKFLOW.md`. Selebihnya jalan sendiri.
 
-## Routing skill
+## Routing skill (film)
 | Tahap | Skill |
 |---|---|
-| ide, topik | `content-strategist` |
-| riset | `psychology-researcher` |
-| hook, naskah | `retention-scriptwriter` |
-| kritik retensi | `retention-editor` |
-| storyboard, animatic | `storyboard-director` (+ `sutradara`, `growkaz-style`) |
+| naskah, dialog, ending | `retention-scriptwriter` (mode film) + `retention-editor` (kritik) |
+| storyboard, rencana shot | `storyboard-director` (+ `sutradara`, `growkaz-style`) |
+| gerak karakter dan kamera (tahap 6 dan 8) | **`motion-intelligence`** |
 | kode adegan, render, QC teknis | `video-engineer` (+ `remotion-fitur` untuk 3D/Remotion) |
-| analitik, eksperimen | `performance-analyst` |
+Skill penjelas (ide/riset/analitik) diarsipkan di `archive/explainer/skills/`; panggil hanya bila user meminta video penjelas.
 
 ## File penting
-`STATUS.md` posisi terakhir · `WORKFLOW.md` alur · `KEPUTUSAN.md` keputusan user (menang bila bentrok) · `brand/` (strategi-channel, sistem-ide, riset, naskah-engine, retention, storyboard-visual, audio, qc, produksi-teknis, aturan-operasional, dna-video, palet-emosi, gaya-growkaz, cek-bug) · `templates/` · `analitik/` · `riset/` · `naskah/` · `caption/`.
+`STATUS.md` · `WORKFLOW.md` · `KEPUTUSAN.md` · `brand/film-pendek.md` · `brand/growkaz/` · `brand/palet-emosi.md` · `brand/aturan-operasional.md` · `templates/film-bible.md`, `templates/qc-film.md`, `templates/naskah.md`, `templates/storyboard.md` · `research/motion-intelligence-film.md` · `archive/README.md` (klasifikasi file lama) · benchmark gerak `studio/projects/uji-film-gerak-shorts`.
 
 ## Perintah
-`tools/produksi.sh {setup|init|timeline|shots|cek|palet|sheet|stills|final|qc|cover}` · `python3 tools/skor-ide.py ide.json` · `python3 tools/cek-naskah.py naskah/<slug>.md --brief riset/<slug>.md --durasi N` · `python3 tools/qc-teknis.py <mp4> --durasi N` · `python3 tools/analitik.py --by <kolom>` · render dari `studio/` selalu dengan `CHROMIUM_PATH=/opt/pw-browsers/chromium`.
-
-## Aturan user setelah reengineering (menang atas isi lama bila bentrok)
-- **Opening berganti tiap video** (27 Nov): jangan buka dengan vonis raksasa + burst seperti video 17-21, dan jangan ulang bentuk pembuka video sebelumnya.
-- **Cover** (27 Nov): adegan stickman dari video (tokoh + latar) + teks 2-4 kata di pita tengah, dengan warna komik video itu (template `studio/projects/hari-ke-10-cover/` atau cover Disuruh Jadi Males).
-- **Tanpa nomor episode** (28 Nov): jangan tampilkan angka episode ("#23", "Hari ke-", dsb.) di video, cover, judul, maupun caption. Penomoran hanya untuk catatan internal (arsip, STATUS, nama folder Drive).
-
+`tools/produksi.sh {setup|init|timeline|shots|cek|palet|sheet|stills|final|qc|cover}` · `python3 tools/cek-sutradara.py <slug> --film` · `python3 tools/qc-teknis.py <mp4> --durasi N` · `python3 tools/cek-visual.py frame <still...>` · `python3 tools/animatic.py <slug>`.

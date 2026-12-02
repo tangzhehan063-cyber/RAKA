@@ -1,6 +1,6 @@
 ---
 name: storyboard-director
-description: Mengubah naskah final RAKA menjadi storyboard dan animatic (STEP 10-11): tiap scene punya fungsi retensi dan alasan visual, memilih visual (stickman, diagram, UI simulasi, metafora benda, 3D) menurut kebutuhan, menjaga identitas RAKA. Pakai setelah VO dan timestamp ada, sebelum menulis kode adegan. Melengkapi skill sutradara dan growkaz-style.
+description: Mengubah naskah final film RAKA menjadi storyboard dan rencana shot (WORKFLOW tahap 6): fungsi cerita per shot, framing dan sudut, blocking, `shots.tsv`, lalu memanggil motion-intelligence untuk `story/motion.md`. Storyboard dan animatic (STEP 10-11 lama): tiap scene punya fungsi retensi dan alasan visual, memilih visual (stickman, diagram, UI simulasi, metafora benda, 3D) menurut kebutuhan, menjaga identitas RAKA. Pakai setelah VO dan timestamp ada, sebelum menulis kode adegan. Melengkapi skill sutradara dan growkaz-style.
 ---
 # storyboard-director
 
@@ -16,3 +16,6 @@ description: Mengubah naskah final RAKA menjadi storyboard dan animatic (STEP 10
 
 ## Quality gate
 Tiap scene punya fungsi + alasan; tidak ada visual dekoratif murni; cek-sutradara tanpa GAGAL; konsisten dengan naskah dan timestamp.
+
+## Film (tahap 6)
+Per shot tentukan fungsi cerita, framing/sudut, blocking, hero, kamera dan **alasan naratifnya**. Kolom gerak (aksi, bobot, timing, follow-through, tahan) diisi lewat skill `motion-intelligence` ke `story/motion.md`; storyboard-director tidak memutuskan kurva atau durasi gerak. Aturan "frame 0 harus hook dan shot >5,5 dtk wajib berubah" di bawah = penjelas; untuk film pakai penilaian cerita (boleh tahan lebih lama bila beralasan).

@@ -6,7 +6,7 @@
 #   tools/produksi.sh init     <slug> <url|mp3>     # unduh VO, buat proyek, salin library, default Shorts
 #   tools/produksi.sh timeline <slug> <words_url|json>  # Scribe words.json -> timeline (angka jadi digit)
 #   tools/produksi.sh shots    <slug>               # story/shots.tsv -> story/shots.json
-#   tools/produksi.sh cek      <slug>               # cek sutradara (ritme, transisi, kamera, waktu baca, suara, palet, animasi); GAGAL wajib diperbaiki
+#   tools/produksi.sh cek      <slug> [--film]               # cek sutradara (ritme, transisi, kamera, waktu baca, suara, palet, animasi); GAGAL wajib diperbaiki
 #   tools/produksi.sh palet    <slug> [gaya,gaya,..] [t1,t2]  # perbandingan gaya warna untuk pilihan user (WAJIB sebelum sheet) -> build/styles/style_grid.png
 #   tools/produksi.sh sheet    <slug>               # cek sutradara + contact sheet 0.5x + overlay zona aman TikTok -> build/sheets/safe.png (CEK DENGAN MATA)
 #   tools/produksi.sh stills   <slug> 1.2,30.5      # still tertentu 0.5x -> build/stills/sheet_01.png
@@ -46,7 +46,7 @@ EOF
   ;;
 shots)
   python3 "$ROOT/tools/shots_tsv.py" "$PA/story/shots.tsv" "$PA" ;;
-cek) python3 "$ROOT/tools/cek-sutradara.py" "$slug" ;;
+cek) python3 "$ROOT/tools/cek-sutradara.py" "$slug" "${@:3}" ;;   # tambah --film untuk mode film
 palet)
   styles="${3:-paper,clay,lembut,sakura,lavender,indigo,arctic,ember}"
   times="${4:-$(python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); n=d["duration"]; print("%.1f,%.1f" % (n*0.12, n*0.62))' "$PA/story/shots.json")}"

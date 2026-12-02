@@ -5,6 +5,8 @@ description: Panduan gaya GrowKaz Stickman untuk video RAKA (stickman 9:16): tam
 
 # Gaya GrowKaz untuk RAKA
 
+> **Film pendek:** aturan 2-3 (60-75% gelap, rim di setiap tokoh, latar depan buram, "atmosfer dan gerak kamera di setiap shot") adalah preset *drama malam*; pilih sesuai genre (`brand/film-pendek.md` C-D). Rim, parallax, dan blur adalah alat, bukan kewajiban.
+
 Baca `brand/gaya-growkaz.md` (ringkasan, skor video kita, resep per babak, checklist) lalu bila perlu `brand/growkaz/style-bible.md` (tampilan lengkap), `engine-api.md` (API), `story-breakdown.md` (tempo), `sound-design.md`, `render-qc.md`. Semua salinan dari plugin resmi di `plugin/GrowKaz_Stickman.plugin`.
 
 ## Aturan yang paling sering terlewat

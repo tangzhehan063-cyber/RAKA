@@ -1,6 +1,6 @@
 ---
 name: retention-editor
-description: Kritik editorial naskah/storyboard RAKA (STEP 7): peta retensi per segmen, skor risiko drop 1-5, kalimat yang bisa dihapus, jembatan rasa ingin tahu, payoff vs hook. Pakai setelah naskah ditulis dan sekali lagi pada animatic. Hanya penilaian editorial, bukan prediksi retensi.
+description: Kritik editorial naskah/storyboard film pendek RAKA: tegangan, tempo, kejelasan keinginan-hambatan-perubahan, payoff emosional, bagian yang bisa dipotong (WORKFLOW tahap 4 sebelum G3 dan tahap 11 QC). Kritik editorial naskah/storyboard RAKA (STEP 7 lama): peta retensi per segmen, skor risiko drop 1-5, kalimat yang bisa dihapus, jembatan rasa ingin tahu, payoff vs hook. Pakai setelah naskah ditulis dan sekali lagi pada animatic. Hanya penilaian editorial, bukan prediksi retensi.
 ---
 # retention-editor
 
@@ -16,3 +16,6 @@ description: Kritik editorial naskah/storyboard RAKA (STEP 7): peta retensi per 
 
 ## Quality gate
 Tidak ada segmen skor 5 tersisa; tiap potongan beralasan; payoff sepadan; fakta tidak berubah dari research brief.
+
+## Mode film
+Nilai: (1) apakah keinginan, hambatan, dan perubahan tokoh terbaca; (2) tempo dan tegangan per adegan (di mana perhatian jatuh); (3) payoff emosional vs setup; (4) baris yang tidak menambah cerita/emosi/gambar; (5) momen khas. Gunakan `templates/qc-film.md` di tahap 11. Tetap penilaian editorial, bukan prediksi retensi. Bagian di atas = mode penjelas lama.

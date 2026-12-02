@@ -1,8 +1,10 @@
 ---
 name: video-engineer
-description: Implementasi video RAKA di engine GrowKaz (studio/) dan Remotion/Three.js (remotion-3d/): kode adegan, render deterministik, pipeline produksi.sh, katalog komponen visual yang sudah ada, QC teknis. Pakai di STEP 12-15 setelah storyboard disetujui. Tanpa API gambar/video AI; semua visual dibuat dengan kode.
+description: Implementasi video RAKA di engine GrowKaz (studio/) dan Remotion/Three.js (remotion-3d/): kode adegan, render deterministik, pipeline produksi.sh, katalog komponen visual yang sudah ada, QC teknis. Pakai di WORKFLOW tahap 7-8 dan 10-12 (STEP 12-15 lama) setelah storyboard disetujui. Tanpa API gambar/video AI; semua visual dibuat dengan kode.
 ---
 # video-engineer
+
+> **Film pendek:** di tahap 8 ikuti `story/motion.md` dan resep kode di skill `motion-intelligence` §21; jalankan `cek-sutradara.py <slug> --film`. Katalog di bawah tetap berlaku.
 
 **Input:** storyboard + `shots.tsv` + timeline VO + gaya. **Output:** kode adegan di `studio/projects/<slug>-shorts/scenes/`, render, MP4 + QC teknis. **Batas:** tidak mengganti engine tanpa benchmark dan alasan teknis; tidak membuat API baru; tidak memakai layanan AI visual eksternal. Detail teknis & contekan API: `brand/produksi-teknis.md`; gaya: skill `growkaz-style`; Remotion/3D: skill `remotion-fitur`.
 

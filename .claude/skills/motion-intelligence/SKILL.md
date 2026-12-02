@@ -1,12 +1,11 @@
 ---
 name: motion-intelligence
-description: "[DRAFT v0.3-uji, NONAKTIF, belum disetujui user. Jangan dipakai di produksi.] Lapisan prinsip dan keputusan gerak untuk video RAKA (engine 2D GrowKaz, 24 fps, deterministik, CPU): maksud gerak, timing, spacing, bobot dan momentum, antisipasi, follow-through, arc, hierarki, staging, kamera, ritme, diam, kontinuitas."
-disable-model-invocation: true
+description: "Arahan gerak karakter dan kamera untuk film animasi pendek RAKA di engine GrowKaz (2D deterministik, 24 fps): acting, body mechanics, bobot dan momentum, antisipasi, follow-through, overlap, arc, timing dan spacing, hold, gerak emosional, koreografi kamera, kontinuitas. Pakai di WORKFLOW tahap 6 (storyboard dan rencana shot: tulis story/motion.md) dan tahap 8 (produksi animasi: terjemahkan ke kode, uji dengan cek-sutradara --film). Bukan untuk memilih gaya/palet (growkaz-style) atau menulis cerita."
 ---
 
-# Motion Intelligence (DRAFT v0.3-uji, 25 Nov 2026)
+# Motion Intelligence (v0.4, 2 Des 2026: aktif untuk film pendek)
 
-> **Status: draf untuk review manusia** (`research/motion-intelligence-audit.md`). Belum terhubung ke `CLAUDE.md`, `WORKFLOW.md`, `growkaz-style`, `sutradara`, maupun `remotion-fitur`; tidak ada skill lain yang merujuknya. Aktifkan hanya atas persetujuan user.
+> **Status (2 Des 2026):** diaktifkan **hanya untuk film pendek** (tahap 6 dan 8 di `WORKFLOW.md`) setelah lolos benchmark `studio/projects/uji-film-gerak-shorts` (bukti dan keterbatasan di `research/motion-intelligence-film.md`). Tidak dipanggil otomatis di tahap lain dan tidak berlaku untuk video penjelas lama (`archive/`). Bagian 19-24 di bawah adalah tambahan untuk film; bagian 1-18 (v0.3-uji) tetap jadi prinsip dasar dan angka berlabel [R]/[E]/[T] tidak berubah.
 
 **Cara membaca angka di skill ini.** Setiap angka punya label status:
 - **[R]** konvensi tertulis RAKA yang sudah ada (pemiliknya dokumen lain; skill ini tidak menambah kewajiban).
@@ -104,7 +103,7 @@ Susun prioritas: **primer** (yang harus dilihat) → **pendukung** (membantu pri
 - **Diam sebagai pilihan kamera** layak dipertimbangkan bila meningkatkan fokus, bobot emosi, pemahaman, ketegangan, timing, kejutan visual, atau kontras dengan gerak di sekitarnya. Menggerakkan kamera hanya karena "harus bergerak" adalah dekorasi.
 - Panduan gerak kamera yang berguna tetap berlaku (dorong, tarik, geser, ikuti, roll, guncang pada benturan, orbit 3D); satu shot sebaiknya punya satu niat kamera, boleh memakai lebih dari satu sumbu.
 - Bila kamera mengikuti tokoh, jeda pengikutan memberi rasa bobot; besar jeda ditentukan dari kecepatan dan emosi adegan.
-- **Konflik aktual yang belum diputuskan user:** `dna-video.md` §4 ("gerak kamera di setiap shot"), `growkaz-style` #3 dan checklist §6, `style-bible` ("Every shot moves"), dan `sutradara` B4 ("tidak ada kamera diam total") bertentangan dengan butir di atas. Skill ini tidak menentukan mana yang benar. Sampai user memutuskan, produksi tetap mengikuti aturan RAKA yang tertulis (itu status quo, bukan penilaian); butir di atas hanya pertimbangan.
+- **Untuk film pendek konflik ini sudah diputuskan** (`brand/film-pendek.md` bagian D, `KEPUTUSAN.md` 2 Des): kamera diam sah bila beralasan. Untuk video penjelas lama, catatan berikut tetap berlaku. **Konflik lama (penjelas):** `dna-video.md` §4 ("gerak kamera di setiap shot"), `growkaz-style` #3 dan checklist §6, `style-bible` ("Every shot moves"), dan `sutradara` B4 ("tidak ada kamera diam total") bertentangan dengan butir di atas. Skill ini tidak menentukan mana yang benar. Sampai user memutuskan, produksi tetap mengikuti aturan RAKA yang tertulis (itu status quo, bukan penilaian); butir di atas hanya pertimbangan.
 
 ## 11. Ritme, diam, dan restraint
 - Ritme lahir dari kontras: cepat dan pelan, gerak dan tahan, benturan dan pemulihan. Tahan setelah benturan atau pengungkapan memberi waktu bagi mata.
@@ -169,5 +168,57 @@ Contoh bersifat ilustrasi arah berpikir, bukan resep.
 
 **Adegan banyak elemen.** Tentukan primer dan arah mata; sisanya mendukung, diredam, atau diam. Bila adegan tetap terlalu padat, pertimbangkan membaginya menjadi dua shot.
 
+
 ---
-*Skill ini sengaja berfokus pada prinsip dan keputusan. Sumber, keputusan per prinsip, dan temuan engine/QC yang masih terpisah ada di `research/motion-intelligence-audit.md`.*
+# Tambahan v0.4 untuk film pendek
+
+## 19. Hubungan dengan skill, dokumen, dan engine
+| Pihak | Peran | Batas |
+|---|---|---|
+| `storyboard-director` | memilih shot dan fungsi cerita per shot | tidak memutuskan *bagaimana* bergerak; ia memanggil motion-intelligence untuk kolom gerak |
+| **`motion-intelligence`** | memutuskan **bagaimana** tokoh dan kamera bergerak (niat, bobot, timing, kurva, tahan) dan menuliskannya di `story/motion.md` | tidak memilih palet/gaya, tidak menulis cerita, tidak mengubah engine |
+| `growkaz-style` | tampilan: cahaya, rim, parallax, kosakata shot, grafik | gerak kamera "di setiap shot" tidak berlaku untuk film |
+| `sutradara` (+ `brand/sutradara.md`) | ritme, suara, waktu baca, cek sebelum render | angkanya dikalibrasi untuk penjelas 25-45 dtk; di film jadi SARAN, bukan syarat |
+| `video-engineer` | menulis kode adegan dan render | mengikuti `story/motion.md`; resep kode di §21 |
+| engine GrowKaz | menyediakan `drawFigure`, `POSES`, `posesAt`, `key`, `ease`, `layer`, `blurLayer`, `shake`, `walkPose`, `bigFace`, `T.dolly/orbit` | **tidak diubah** demi teori; kekurangan dicatat di `brand/film-pendek.md` G |
+Urutan bila bertentangan: keputusan user > cerita > keterbacaan > niat gerak > fisika > rujukan gaya > biaya.
+
+## 20. Panduan gerak film (apa dan kenapa; angka = titik awal yang diuji dengan mata)
+- **Acting.** Gerak menunjukkan *apa yang dipikirkan tokoh*, bukan apa yang dilakukannya. Urutan emosi yang terbaca: **mata, kepala, badan** (overlap: mata mendahului ±0,25 dtk, kepala menyusul, badan terakhir). Reaksi datang **terlambat** setelah pemicu (±0,3-0,5 dtk) agar terasa diproses. Ekspresi berubah di satu titik yang jelas, lalu **tahan** supaya terbaca.
+- **Body mechanics.** Berat badan turun sebelum naik (jongkok sebelum lompat/angkat); pusat massa bergeser ke arah beban; kaki menancap tanpa selip (fase langkah = jarak / panjang langkah). Beban di tangan mengubah postur seluruh badan, bukan hanya lengan.
+- **Bobot dan momentum.** Benda berat: mulai lambat, **tersendat/ragu** sebelum terangkat, goyang kecil saat menahan, benturan terasa saat mendarat (pantulan teredam kecil, debu), tokoh melunak setelahnya. Benda ringan tidak diberi pantulan.
+- **Antisipasi.** Panjang dan kedalaman mengikuti kekuatan aksi; lewati bila kejutan adalah poinnya.
+- **Follow-through dan overlap.** Bagian yang terpisah (kotak di tangan, label, debu, kamera) berhenti **setelah** penggeraknya, teredam. Satu atau dua saja per momen.
+- **Arc dan spacing.** Gerak organik melengkung; tabrakan/mekanis boleh lurus. Spacing: padat di awal-akhir (ease), renggang di tengah; tersendat = hampir berhenti lalu lanjut.
+- **Hold dan jeda.** Tahan di momen emosi (≥1 dtk bila kata/gambar membawa makna); diam harus *terlihat sengaja* (napas kecil tetap hidup).
+- **Gerak emosional.** Lambat dan kecil = berat/sedih; cepat dan lurus = marah/panik; ritme tak rata = gugup. Kontras lebih bernilai daripada intensitas.
+- **Kamera sinematik.** Dorong = fokus/intim; tarik = konteks/kesepian; pan/tilt = perhatian pindah; tracking dengan jeda = bobot; guncang = hanya benturan; rack focus = perhatian pindah ke yang dilihat tokoh. Satu niat kamera per shot.
+- **Kontinuitas.** Keadaan tokoh dan benda = fungsi satu waktu global; shot hanya menyorotnya dari kamera berbeda.
+- Jangan menerapkan semua prinsip di semua adegan. Setiap gerak punya tujuan cerita dan cocok dengan tokoh (tokoh gugup tidak bergerak seperti tokoh percaya diri).
+
+## 21. Resep GrowKaz (semua dipakai dan diuji di `uji-film-gerak-shorts`)
+| Niat | Kode |
+|---|---|
+| keadaan bersama antarshot | satu `act(T)` dari waktu global `T = info.shot.start + t`; shot hanya memanggil `scene(g, T, cam)` |
+| bobot tersendat | `key(T, [[t0,0],[t1,0.25],[t2,0.30],[t3,1]], ease.inOut)` sebagai kekuatan blend `mixVal(poseA, poseB, k)`; `shake(T, 3, 38, seed)` selama sendat |
+| antisipasi | blend pelan ke pose rendah (`POSES.crouch`) sebelum aksi, `ease.inOut` 0,6 dtk |
+| overshoot bangkit | `key` melewati 1 (mis. 1,12) lalu kembali 1 |
+| follow-through benda | offset `a * Math.exp(-6 d) * Math.cos(w d)` dari waktu berhenti penggerak |
+| pantulan benturan | `hop = A * Math.exp(-7 d) * Math.abs(Math.sin(15 d))`, squash singkat, debu menyusul |
+| langkah tanpa selip | `phase = Math.PI * (x - x0) / panjangLangkah` (panjang langkah = 2 × `stride` × `s`) |
+| mata mendahului kepala | `look` pindah di `t0`, `tilt` di `t0 + 0,25`, `expr` di `t0 + 0,4` (`bigFace`) |
+| kamera mengikuti dengan jeda | `cam.x = posisi(T - 0,35)`; tilt mengikuti benda dengan jeda yang sama |
+| rack focus | `blurLayer(g, lerp(9, 0, k), latar)` dan `blurLayer(g, lerp(0, 5, k), tokoh)` selama 0,7-0,8 dtk |
+| guncang hanya pada benturan | `shake(T, amp*(1-d/0,3), 40, seed)` untuk `d` 0..0,3 dtk |
+Determinisme: tanpa `Math.random`/`Date.now`; acak lewat `rng(seed)`. Terbukti: dua render benchmark menghasilkan hash 456 frame yang sama.
+
+## 22. Alur di workflow film
+- **Tahap 6 (storyboard + rencana shot):** untuk tiap shot isi tabel `story/motion.md` (framing/sudut, aksi dan niat, bobot, timing/spacing, follow-through, kamera dan alasannya, tahan). Format: `studio/projects/uji-film-gerak-shorts/story/motion.md`.
+- **Tahap 8 (produksi animasi):** tulis kode mengikuti tabel itu (resep §21), jalankan `python3 tools/cek-sutradara.py <slug> --film`, lihat contact sheet dan frame di momen kunci (antisipasi, puncak, benturan, tahan), perbaiki satu putaran.
+- Tidak dipanggil di tahap 1-5 maupun 10-12.
+
+## 23. Yang tidak bisa dinilai otomatis (dicatat jujur)
+`cek-sutradara.py` bagian 8 hanya melihat **indikator di kode**: determinisme (GAGAL di `--film`), jumlah jenis easing, pantulan/overshoot, penanda jeda/ikut, kunci pose, blurLayer dinamis, keberadaan `story/motion.md`. Ia **tidak** menilai: acting yang meyakinkan, bobot yang terbaca, tahan yang bermakna, kontinuitas kostum/arah, motivasi kamera, dan tidak mendeteksi gerak yang dibuat dengan pola kode lain. Itu dinilai dengan mata (`templates/qc-film.md`).
+
+## 24. Batas dan eksperimen
+Hit-stop, animasi "di dua", stagger, remap waktu, dan pose antara otomatis tetap eksperimental (§14). Benchmark menguji pose antara lewat kurva `key()` pada blend, bukan lewat perubahan engine.

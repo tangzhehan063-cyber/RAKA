@@ -1,5 +1,7 @@
 # Retention engine (STEP 7)
 
+> **Konteks (2 Des 2026):** pertanyaan retensi untuk video penjelas; untuk film dipakai sebagai referensi tempo, bukan syarat.
+
 **Penilaian editorial, bukan prediksi.** Tidak ada angka retensi yang bisa dijamin dari naskah. Skor risiko di sini hanya membantu memotong dan menyusun ulang. Kebenaran datang dari `analitik/`.
 
 ## 13 pertanyaan per naskah
