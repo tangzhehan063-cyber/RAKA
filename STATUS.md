@@ -1,5 +1,24 @@
 # STATUS (baca ini dulu, lalu ikuti `WORKFLOW.md`; alur film sejak 2 Des 2026)
 
+## 3 Des 2026: film "Lomba Sabar" SELESAI (workflow film v3, komik bergerak v2, komikJingga)
+- Konsep dari user (G1), naskah 180 kata (G2, humanizer), suara Gemini Charon (G3; atempo 1,1, hening 1 dtk + 0,6 dtk), contact sheet di-ACC setelah perbaikan bug (G4).
+- Hasil: 83,65 dtk, 23 shot, MP4 18,6 MB (render 1 mnt 35 dtk), QC teknis 0 GAGAL (-13,9 LUFS, TP -1,5 dBTP), `cek-sutradara --film` 0 GAGAL, lint bersih, 129 cue SFX (`tools/webtoon_sfx.py`).
+- Pola retensi dipakai: cold open, detail ditanam (kalender MINGGU) lalu dibayar, eskalasi tiga lalu patah, punchline tersembunyi (gulir membuka, fitur `peek`), akhir menyambung ke pembuka. Alat: gulir kilat, impact frame, goyang, zoom isi panel.
+- Pelajaran: lihat `brand/cek-bug.md` "Kode adegan". Cover: gambar harus mengisi seluruh kanvas (bukan di-translate dengan area kosong), caption 151 karakter harus dipangkas ke ≤150.
+- Drive: folder "29 - Lomba Sabar" (id `13Fg1tyhsXYEpZTYvKMRVrftb50Gc0e3s`): cover, VO, caption, naskah. MP4 (>3,1 MB) diunggah manual oleh user.
+
+## 3 Des 2026: perbaikan bug gambar + proses kode (Lomba Sabar, belum render final)
+- Tinjauan satu-per-satu 23 still menemukan bug sistemik; diperbaiki di library `webtoon.js` (pita lettering `panel()/lettering()`, teks terukur dan dijepit, `anchor` menjaga zona caption), bangku untuk tokoh duduk, peci cokelat, gelembung pikiran dinaikkan.
+- Alat baru: `tools/lint_scenes.sh` + `eslint.scene.config.mjs` (otomatis di `produksi.sh sheet`/`final`; tangkap `no-undef`, `Math.random`), `tools/panel_gallery.py` (`produksi.sh gallery`), `sheet` gagal bila ada `shot error`. Aturan menulis adegan: `brand/cek-bug.md` bagian "Kode adegan".
+- Lomba Sabar: VO 83,65 dtk, 23 shot, 129 cue SFX (`tools/webtoon_sfx.py`); menunggu ACC contact sheet baru (G4).
+
+## 2 Des 2026: film "Kucing yang Sudah Pulang" SELESAI (workflow film v3, komik bergerak, komikJingga)
+- Konsep dari user (G1), naskah 173 kata (G2, humanizer), suara Gemini Charon (G3; model `gemini-2.5-flash-preview-tts`, atempo 1,1, hening 1 dtk sebelum Oyen muncul), contact sheet di-ACC (G4).
+- Hasil: 79,63 dtk, 23 shot (1 shot per baris strip webtoon), MP4 17,1 MB (render 1 mnt 32 dtk), QC teknis 0 GAGAL (-13,6 LUFS, TP -1,4 dBTP), `cek-sutradara --film` 0 GAGAL (SARAN: potongan shot tidak di awal kata, tidak terlihat karena strip kontinu).
+- `story/motion.md` ditulis dengan skill motion-intelligence (tahap 6). Momen khas: Oyen di bantal setelah hening 1 dtk; got berisi sandal.
+- Pelajaran: (1) helper `frame` harus ikut disalin saat memakai ulang 02_komik.js; (2) teks poster penutup bertabrakan dengan mahkota kucing, geser poster ke atas; (3) judul cover "SUDAH PULANG?" di ukuran 118 terpotong, 100 muat.
+- Drive: folder "28 - Kucing yang Sudah Pulang" (id `1DQo_I4I1--NbDvBWoqO-A4ymHYn8Taz_`) berisi cover, VO, caption, naskah. MP4 (>3,1 MB) belum diunggah (batas konektor): unggah manual.
+
 ## 2 Des 2026: REFOCUS ke film animasi pendek (cabang `claude/refocus-short-film`, PR ke main)
 - RAKA = sistem produksi **film animasi pendek** di GrowKaz. Alur: `WORKFLOW.md` (12 tahap, 5 gerbang). Pedoman: `brand/film-pendek.md`. Hierarki instruksi di `CLAUDE.md`. Penjelas lama diarsipkan (`archive/README.md`).
 - Motion Intelligence v0.4 aktif untuk film (tahap 6 dan 8) setelah benchmark `studio/projects/uji-film-gerak-shorts`: render 19 dtk, hash 456 frame identik dua kali, `cek-sutradara --film` 0 GAGAL. Bukti dan keterbatasan: `research/motion-intelligence-film.md`.

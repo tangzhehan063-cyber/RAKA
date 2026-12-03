@@ -1,0 +1,1295 @@
+{
+ "title": "Lomba Sabar (komik bergerak)",
+ "duration": 83.65,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 4.0,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s02",
+   "start": 4.0,
+   "end": 6.7,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s03",
+   "start": 6.7,
+   "end": 9.8,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s04",
+   "start": 9.8,
+   "end": 14.4,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s05",
+   "start": 14.4,
+   "end": 19.0,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s06",
+   "start": 19.0,
+   "end": 21.4,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s07",
+   "start": 21.4,
+   "end": 23.8,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s08",
+   "start": 23.8,
+   "end": 28.4,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s09",
+   "start": 28.4,
+   "end": 31.7,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s10",
+   "start": 31.7,
+   "end": 35.1,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s11",
+   "start": 35.1,
+   "end": 37.7,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s12",
+   "start": 37.7,
+   "end": 45.1,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s13",
+   "start": 45.1,
+   "end": 46.5,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s14",
+   "start": 46.5,
+   "end": 48.0,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s15",
+   "start": 48.0,
+   "end": 51.2,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s16",
+   "start": 51.2,
+   "end": 54.5,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s17",
+   "start": 54.5,
+   "end": 57.7,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s18",
+   "start": 57.7,
+   "end": 63.3,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s19",
+   "start": 63.3,
+   "end": 66.2,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s20",
+   "start": 66.2,
+   "end": 69.1,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s21",
+   "start": 69.1,
+   "end": 74.3,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s22",
+   "start": 74.3,
+   "end": 79.7,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30.0
+   }
+  },
+  {
+   "id": "s23",
+   "start": 79.7,
+   "end": 83.65,
+   "line": "panel komik webtoon menggulir",
+   "scene": "halaman komik bergerak",
+   "set": "komik",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -30.0
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 44.2,
+   "mood": "calm",
+   "intensity": 0.2
+  },
+  {
+   "start": 45.4,
+   "end": 64.2,
+   "mood": "mystery",
+   "intensity": 0.2
+  },
+  {
+   "start": 66.4,
+   "end": 83.6,
+   "mood": "hopeful",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.23,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.01,
+   "seed": 81
+  },
+  {
+   "t": 0.3,
+   "name": "wind",
+   "gain": -26,
+   "dur": 5
+  },
+  {
+   "t": 3.6,
+   "name": "whoosh",
+   "gain": -12,
+   "dur": 0.6,
+   "pitch": 1.0,
+   "seed": 41
+  },
+  {
+   "t": 4.33,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.93,
+   "seed": 82
+  },
+  {
+   "t": 4.6,
+   "name": "hit",
+   "gain": -14,
+   "pitch": 0.6
+  },
+  {
+   "t": 5.53,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.18,
+   "seed": 83
+  },
+  {
+   "t": 6.1,
+   "name": "whoosh",
+   "gain": -12,
+   "dur": 0.6,
+   "pitch": 1.0,
+   "seed": 42
+  },
+  {
+   "t": 7,
+   "name": "hit",
+   "gain": -13,
+   "pitch": 0.8,
+   "seed": 72
+  },
+  {
+   "t": 7.03,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.89,
+   "seed": 84
+  },
+  {
+   "t": 7.1,
+   "name": "footstep",
+   "gain": -16
+  },
+  {
+   "t": 7.3,
+   "name": "footstep",
+   "gain": -16
+  },
+  {
+   "t": 7.5,
+   "name": "footstep",
+   "gain": -16
+  },
+  {
+   "t": 7.7,
+   "name": "footstep",
+   "gain": -16
+  },
+  {
+   "t": 7.9,
+   "name": "hit",
+   "gain": -12,
+   "pitch": 0.8
+  },
+  {
+   "t": 9.5,
+   "name": "whoosh",
+   "gain": -12,
+   "dur": 0.6,
+   "pitch": 1.0,
+   "seed": 43
+  },
+  {
+   "t": 10.13,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.12,
+   "seed": 85
+  },
+  {
+   "t": 10.6,
+   "name": "tick",
+   "gain": -18,
+   "pitch": 0.6
+  },
+  {
+   "t": 10.85,
+   "name": "tick",
+   "gain": -18,
+   "pitch": 0.6
+  },
+  {
+   "t": 11.1,
+   "name": "tick",
+   "gain": -18,
+   "pitch": 0.6
+  },
+  {
+   "t": 11.53,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.03,
+   "seed": 86
+  },
+  {
+   "t": 12.2,
+   "name": "tick",
+   "gain": -18,
+   "pitch": 0.5
+  },
+  {
+   "t": 12.45,
+   "name": "tick",
+   "gain": -18,
+   "pitch": 0.5
+  },
+  {
+   "t": 13.1,
+   "name": "blip",
+   "gain": -12,
+   "pitch": 1.4
+  },
+  {
+   "t": 14.2,
+   "name": "whoosh",
+   "gain": -7,
+   "dur": 0.35,
+   "pitch": 1.5,
+   "seed": 44
+  },
+  {
+   "t": 14.73,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.88,
+   "seed": 87
+  },
+  {
+   "t": 15.1,
+   "name": "tear",
+   "gain": -13,
+   "pitch": 0.7
+  },
+  {
+   "t": 15.2,
+   "name": "whoosh",
+   "gain": -13,
+   "dur": 0.6,
+   "pitch": 0.8
+  },
+  {
+   "t": 17.13,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.1,
+   "seed": 88
+  },
+  {
+   "t": 17.9,
+   "name": "pop",
+   "gain": -9,
+   "pitch": 0.55,
+   "dur": 0.22
+  },
+  {
+   "t": 18.9,
+   "name": "whoosh",
+   "gain": -7,
+   "dur": 0.35,
+   "pitch": 1.5,
+   "seed": 45
+  },
+  {
+   "t": 19.3,
+   "name": "hit",
+   "gain": -13,
+   "pitch": 0.8,
+   "seed": 75
+  },
+  {
+   "t": 19.33,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.87,
+   "seed": 89
+  },
+  {
+   "t": 20.0,
+   "name": "hit",
+   "gain": -10,
+   "pitch": 0.7
+  },
+  {
+   "t": 21.4,
+   "name": "whoosh",
+   "gain": -7,
+   "dur": 0.35,
+   "pitch": 1.5,
+   "seed": 46
+  },
+  {
+   "t": 21.7,
+   "name": "impact",
+   "gain": -8,
+   "dur": 1.2,
+   "pitch": 1.1,
+   "seed": 66
+  },
+  {
+   "t": 21.73,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.07,
+   "seed": 90
+  },
+  {
+   "t": 21.8,
+   "name": "riser",
+   "gain": -16,
+   "dur": 0.5
+  },
+  {
+   "t": 22.3,
+   "name": "impact",
+   "gain": -7,
+   "pitch": 0.8,
+   "dur": 0.9
+  },
+  {
+   "t": 22.32,
+   "name": "hit",
+   "gain": -9,
+   "pitch": 0.6
+  },
+  {
+   "t": 23.7,
+   "name": "whoosh",
+   "gain": -7,
+   "dur": 0.35,
+   "pitch": 1.5,
+   "seed": 47
+  },
+  {
+   "t": 24.1,
+   "name": "hit",
+   "gain": -13,
+   "pitch": 0.8,
+   "seed": 77
+  },
+  {
+   "t": 24.13,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.88,
+   "seed": 91
+  },
+  {
+   "t": 25.0,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.3
+  },
+  {
+   "t": 25.4,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.2
+  },
+  {
+   "t": 25.8,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.4
+  },
+  {
+   "t": 26.43,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.9,
+   "seed": 92
+  },
+  {
+   "t": 26.9,
+   "name": "blip",
+   "gain": -13,
+   "pitch": 0.5
+  },
+  {
+   "t": 27.4,
+   "name": "blip",
+   "gain": -13,
+   "pitch": 0.45
+  },
+  {
+   "t": 27.5,
+   "name": "whoosh",
+   "gain": -12,
+   "dur": 0.6,
+   "pitch": 1.0,
+   "seed": 48
+  },
+  {
+   "t": 27.9,
+   "name": "blip",
+   "gain": -13,
+   "pitch": 0.4
+  },
+  {
+   "t": 28.73,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.06,
+   "seed": 93
+  },
+  {
+   "t": 29.1,
+   "name": "wind",
+   "gain": -26,
+   "dur": 4
+  },
+  {
+   "t": 31.3,
+   "name": "whoosh",
+   "gain": -12,
+   "dur": 0.6,
+   "pitch": 1.0,
+   "seed": 49
+  },
+  {
+   "t": 32.03,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.26,
+   "seed": 94
+  },
+  {
+   "t": 32.5,
+   "name": "hit",
+   "gain": -13,
+   "pitch": 1.7,
+   "dur": 0.25
+  },
+  {
+   "t": 32.9,
+   "name": "hit",
+   "gain": -14,
+   "pitch": 1.5,
+   "dur": 0.25
+  },
+  {
+   "t": 33.73,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.91,
+   "seed": 95
+  },
+  {
+   "t": 34.2,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 0.5
+  },
+  {
+   "t": 34.9,
+   "name": "whoosh",
+   "gain": -7,
+   "dur": 0.35,
+   "pitch": 1.5,
+   "seed": 50
+  },
+  {
+   "t": 35.43,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.96,
+   "seed": 96
+  },
+  {
+   "t": 35.7,
+   "name": "swish",
+   "gain": -11
+  },
+  {
+   "t": 36.63,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.16,
+   "seed": 97
+  },
+  {
+   "t": 37,
+   "name": "whoosh",
+   "gain": -12,
+   "dur": 0.6,
+   "pitch": 1.0,
+   "seed": 51
+  },
+  {
+   "t": 37.2,
+   "name": "blip",
+   "gain": -11,
+   "pitch": 0.6
+  },
+  {
+   "t": 38.03,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.32,
+   "seed": 98
+  },
+  {
+   "t": 38.2,
+   "name": "hum",
+   "gain": -26,
+   "pitch": 0.8,
+   "dur": 6
+  },
+  {
+   "t": 39.4,
+   "name": "ding",
+   "gain": -22,
+   "pitch": 1.8,
+   "dur": 1.0
+  },
+  {
+   "t": 41.4,
+   "name": "ding",
+   "gain": -22,
+   "pitch": 2.0,
+   "dur": 1.0
+  },
+  {
+   "t": 44.2,
+   "name": "heartbeat",
+   "gain": -26,
+   "dur": 1.2
+  },
+  {
+   "t": 45.15,
+   "name": "whoosh",
+   "gain": -7,
+   "dur": 0.35,
+   "pitch": 1.5,
+   "seed": 52
+  },
+  {
+   "t": 45.4,
+   "name": "impact",
+   "gain": -8,
+   "dur": 1.2,
+   "pitch": 1.1,
+   "seed": 72
+  },
+  {
+   "t": 45.43,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.14,
+   "seed": 99
+  },
+  {
+   "t": 45.45,
+   "name": "tick",
+   "gain": -8,
+   "pitch": 0.6
+  },
+  {
+   "t": 45.48,
+   "name": "stinger",
+   "gain": -10,
+   "dur": 2.0
+  },
+  {
+   "t": 46.3,
+   "name": "whoosh",
+   "gain": -7,
+   "dur": 0.35,
+   "pitch": 1.5,
+   "seed": 53
+  },
+  {
+   "t": 46.8,
+   "name": "hit",
+   "gain": -13,
+   "pitch": 0.8,
+   "seed": 83
+  },
+  {
+   "t": 46.83,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.05,
+   "seed": 100
+  },
+  {
+   "t": 46.95,
+   "name": "swish",
+   "gain": -11
+  },
+  {
+   "t": 47.8,
+   "name": "whoosh",
+   "gain": -7,
+   "dur": 0.35,
+   "pitch": 1.5,
+   "seed": 54
+  },
+  {
+   "t": 48.33,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.34,
+   "seed": 101
+  },
+  {
+   "t": 49.93,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.87,
+   "seed": 102
+  },
+  {
+   "t": 50.7,
+   "name": "whoosh",
+   "gain": -12,
+   "dur": 0.6,
+   "pitch": 1.0,
+   "seed": 55
+  },
+  {
+   "t": 51.53,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.28,
+   "seed": 103
+  },
+  {
+   "t": 51.8,
+   "name": "tick",
+   "gain": -14,
+   "pitch": 0.5
+  },
+  {
+   "t": 52.1,
+   "name": "footstep",
+   "gain": -15
+  },
+  {
+   "t": 52.4,
+   "name": "footstep",
+   "gain": -15
+  },
+  {
+   "t": 54.0,
+   "name": "whoosh",
+   "gain": -12,
+   "dur": 0.6,
+   "pitch": 1.0,
+   "seed": 56
+  },
+  {
+   "t": 54.83,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.99,
+   "seed": 104
+  },
+  {
+   "t": 55.2,
+   "name": "scribble",
+   "gain": -18
+  },
+  {
+   "t": 55.7,
+   "name": "tick",
+   "gain": -9,
+   "pitch": 1.3
+  },
+  {
+   "t": 57.1,
+   "name": "whoosh",
+   "gain": -12,
+   "dur": 0.6,
+   "pitch": 1.0,
+   "seed": 57
+  },
+  {
+   "t": 58.03,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.92,
+   "seed": 105
+  },
+  {
+   "t": 58.2,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 58.8,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 59.4,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 60.0,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 61.33,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.91,
+   "seed": 106
+  },
+  {
+   "t": 61.5,
+   "name": "tick",
+   "gain": -19
+  },
+  {
+   "t": 62.2,
+   "name": "tick",
+   "gain": -19
+  },
+  {
+   "t": 62.7,
+   "name": "whoosh",
+   "gain": -12,
+   "dur": 0.6,
+   "pitch": 1.0,
+   "seed": 58
+  },
+  {
+   "t": 62.9,
+   "name": "tick",
+   "gain": -19
+  },
+  {
+   "t": 63.6,
+   "name": "tick",
+   "gain": -19
+  },
+  {
+   "t": 63.63,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.0,
+   "seed": 107
+  },
+  {
+   "t": 63.65,
+   "name": "riser",
+   "gain": -10,
+   "dur": 0.9
+  },
+  {
+   "t": 64.55,
+   "name": "impact",
+   "gain": -8,
+   "dur": 1.2,
+   "pitch": 1.1,
+   "seed": 78
+  },
+  {
+   "t": 64.55,
+   "name": "stinger",
+   "gain": -6,
+   "dur": 2.5
+  },
+  {
+   "t": 64.57,
+   "name": "impact",
+   "gain": -7,
+   "dur": 1.4
+  },
+  {
+   "t": 66.15,
+   "name": "whoosh",
+   "gain": -7,
+   "dur": 0.35,
+   "pitch": 1.5,
+   "seed": 59
+  },
+  {
+   "t": 66.53,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.26,
+   "seed": 108
+  },
+  {
+   "t": 67.4,
+   "name": "ding",
+   "gain": -12,
+   "pitch": 1.1,
+   "dur": 1.5
+  },
+  {
+   "t": 68.8,
+   "name": "whoosh",
+   "gain": -12,
+   "dur": 0.6,
+   "pitch": 1.0,
+   "seed": 60
+  },
+  {
+   "t": 69.4,
+   "name": "hit",
+   "gain": -13,
+   "pitch": 0.8,
+   "seed": 90
+  },
+  {
+   "t": 69.43,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.94,
+   "seed": 109
+  },
+  {
+   "t": 69.6,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.6
+  },
+  {
+   "t": 69.75,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.5
+  },
+  {
+   "t": 69.9,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.7
+  },
+  {
+   "t": 70.05,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.4
+  },
+  {
+   "t": 72.03,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.14,
+   "seed": 110
+  },
+  {
+   "t": 72.5,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.2
+  },
+  {
+   "t": 72.65,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.1
+  },
+  {
+   "t": 72.8,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.3
+  },
+  {
+   "t": 73.6,
+   "name": "whoosh",
+   "gain": -12,
+   "dur": 0.6,
+   "pitch": 1.0,
+   "seed": 61
+  },
+  {
+   "t": 74.63,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.17,
+   "seed": 111
+  },
+  {
+   "t": 74.7,
+   "name": "wind",
+   "gain": -26,
+   "dur": 5
+  },
+  {
+   "t": 79,
+   "name": "whoosh",
+   "gain": -12,
+   "dur": 0.6,
+   "pitch": 1.0,
+   "seed": 62
+  },
+  {
+   "t": 80.03,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.04,
+   "seed": 112
+  },
+  {
+   "t": 80.2,
+   "name": "whoosh",
+   "gain": -14,
+   "pitch": 0.9
+  },
+  {
+   "t": 81.7,
+   "name": "ding",
+   "gain": -11,
+   "pitch": 1.2,
+   "dur": 1.8
+  },
+  {
+   "t": 82.5,
+   "name": "shimmer",
+   "gain": -22
+  }
+ ]
+}

@@ -8,6 +8,9 @@ description: Implementasi video RAKA di engine GrowKaz (studio/) dan Remotion/Th
 
 **Input:** storyboard + `shots.tsv` + timeline VO + gaya. **Output:** kode adegan di `studio/projects/<slug>-shorts/scenes/`, render, MP4 + QC teknis. **Batas:** tidak mengganti engine tanpa benchmark dan alasan teknis; tidak membuat API baru; tidak memakai layanan AI visual eksternal. Detail teknis & contekan API: `brand/produksi-teknis.md`; gaya: skill `growkaz-style`; Remotion/3D: skill `remotion-fitur`.
 
+## Cara menulis adegan (kurangi bug; detail di `brand/cek-bug.md` bagian "Kode adegan")
+Maks 5 panel/adegan per putaran → `tools/produksi.sh gallery <slug>` (webtoon) atau `stills` → lihat gambar → perbaiki → lanjut. Teks hanya lewat pita lettering `panel(scene, lettering)` (library `webtoon.js`), tokoh duduk di atas bangku, tidak ada warna sama dengan ink kepala, dasar panel di atas zona caption. `tools/produksi.sh lint <slug>` wajib bersih (otomatis di `sheet`/`final`).
+
 ## Aturan teknis
 1. Visual dengan kode saja (canvas/SVG/CSS/three.js/Remotion). Tanpa AI image/video generation. Tanpa network fetch saat render.
 2. Animasi berbasis frame/waktu `t` (deterministik). Random hanya dengan seed. Parameter timing diambil dari timeline kata (`wordTime`).

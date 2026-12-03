@@ -8,6 +8,8 @@
 #   tools/produksi.sh shots    <slug>               # story/shots.tsv -> story/shots.json
 #   tools/produksi.sh cek      <slug> [--film]               # cek sutradara (ritme, transisi, kamera, waktu baca, suara, palet, animasi); GAGAL wajib diperbaiki
 #   tools/produksi.sh palet    <slug> [gaya,gaya,..] [t1,t2]  # perbandingan gaya warna untuk pilihan user (WAJIB sebelum sheet) -> build/styles/style_grid.png
+#   tools/produksi.sh lint     <slug>               # ESLint kode adegan (variabel tak terdefinisi, Math.random, dll.); WAJIB bersih sebelum sheet/final
+#   tools/produksi.sh gallery  <slug> [per=6]       # still tiap baris webtoon -> montase /tmp/gallery_<slug>_N.png (tinjauan bug gambar)
 #   tools/produksi.sh sheet    <slug>               # cek sutradara + contact sheet 0.5x + overlay zona aman TikTok -> build/sheets/safe.png (CEK DENGAN MATA)
 #   tools/produksi.sh stills   <slug> 1.2,30.5      # still tertentu 0.5x -> build/stills/sheet_01.png
 #   tools/produksi.sh final    <slug>               # render penuh + mix + QC (jalankan di background)
@@ -46,6 +48,8 @@ EOF
   ;;
 shots)
   python3 "$ROOT/tools/shots_tsv.py" "$PA/story/shots.tsv" "$PA" ;;
+lint) "$ROOT/tools/lint_scenes.sh" "$slug" ;;
+gallery) python3 "$ROOT/tools/panel_gallery.py" "$slug" "${3:-6}" ;;
 cek) python3 "$ROOT/tools/cek-sutradara.py" "$slug" "${@:3}" ;;   # tambah --film untuk mode film
 palet)
   styles="${3:-paper,clay,lembut,sakura,lavender,indigo,arctic,ember}"
@@ -53,13 +57,17 @@ palet)
   cd "$ST" && node render.mjs --project "$P" --styles "$styles" --at "$times" 2>&1 | grep -iE "error|wrote" | tail -2
   echo "$PA/build/styles/style_grid.png (urutan atas-bawah: $styles; kolom = $times dtk)" ;;
 sheet)
+  "$ROOT/tools/lint_scenes.sh" "$slug" || { echo "!! sheet dibatalkan: perbaiki lint dulu"; exit 1; }
   python3 "$ROOT/tools/cek-sutradara.py" "$slug" || echo "!! cek-sutradara: ada GAGAL, perbaiki dulu"
-  cd "$ST" && node render.mjs --project "$P" --sheet --scale 0.5 --workers "$WORKERS" 2>&1 | grep -iE "error|wrote" | tail -3
+  log="$tmp/sheet.log"; (cd "$ST" && node render.mjs --project "$P" --sheet --scale 0.5 --workers "$WORKERS" > "$log" 2>&1) || true
+  grep -iE "error|wrote" "$log" | tail -3
+  if grep -qi "shot error" "$log"; then echo "!! ADA shot error (lihat di atas): perbaiki sebelum lanjut"; exit 1; fi
   python3 "$ROOT/tools/safezone.py" "$PA/build/sheets/safe.png" $(ls "$PA"/build/sheets/s[0-9][0-9]_*.png | sort -V) ;;   # sheet + zona aman TikTok
 stills)
   cd "$ST" && node render.mjs --project "$P" --stills "$3" --scale 0.5 2>&1 | grep -iE "error|wrote" | tail -3
   python3 "$ROOT/tools/safezone.py" "$PA/build/stills/safe.png" $(ls "$PA"/build/stills/*s_*.png | sort -V) ;;
 final)
+  "$ROOT/tools/lint_scenes.sh" "$slug" || { echo "!! final dibatalkan: perbaiki lint dulu"; exit 1; }
   cd "$ST" && node render.mjs --project "$P" --workers "$WORKERS" 2>&1 | grep -iE "error|done" | tail -3
   python3 audio/mix.py --project "$P" 2>&1 | tail -1
   exec "$ROOT/tools/produksi.sh" qc "$slug" ;;

@@ -60,3 +60,15 @@ Dicatat dari bug nyata di dua channel (RAKA & Channel-Penjelasan). Cek setiap po
 - **Tokoh duduk terlihat berdiri di belakang kasur, HP melayang:** gambar kasur setinggi pinggul (72*s dari lantai), kaki menapak lantai, HP di posisi tangan (`hF` * s).
 - **Teks sticker keluar layar/kurang terbaca:** kata panjang (PROCRASTINATION, PUTUSKAN) pada ukuran 190-200 melewati 1080 px; label berisi fill gelap + teks INK tak terbaca di palet Malam, pakai fill kuning tetap.
 
+
+## Kode adegan: cara menulis agar tidak banyak bug (3 Des 2026, setelah tinjauan Lomba Sabar)
+Bug yang ditemukan di 32 panel pertama: tokoh duduk di udara, teks menimpa papan dan kepala, warna kostum sama dengan ink kepala (peci hitam hilang), tokoh berdiri padahal batuk, gelembung pikiran menutupi kepala, teks punchline jatuh di zona caption, variabel `frame` lupa disalin. Akar: teks ditaruh di koordinat tebakan di atas gambar, 32 panel ditulis sekaligus tanpa dilihat satu per satu, dan tidak ada pemeriksaan otomatis.
+**Aturan:**
+1. **Struktur, bukan tambalan.** Teks hanya di pita lettering (22% atas panel, `panel(scene, lettering)` di `studio/library/sets/webtoon.js`); gambar tidak menyentuh pita. Teks diukur (`measure`) dan dijepit ke lebar panel; narasi panjang otomatis dua baris. Jangan menulis `text()` langsung di atas adegan.
+2. **Kontak tanah.** Tokoh duduk selalu di atas properti (bangku, `bench()`), tidak pernah pose `sit` di udara. Satu sumber skala (`S(h)`), tinggi dudukan konstan. Aksi menentukan pose: batuk = duduk + tangan ke mulut, bukan berdiri.
+3. **Kontras warna.** Kepala tokoh berwarna ink (hampir hitam): topi/peci/rambut tidak boleh hitam atau sangat gelap; pakai warna yang terlihat (peci cokelat).
+4. **Zona caption.** Dasar panel tidak boleh melewati y=1290 (caption y 1300-1390): mesin webtoon menggeser panel tinggi ke atas (`anchor`). Teks punchline ditaruh di tengah-atas panel, bukan bawah.
+5. **Tulis bertahap, lihat tiap tahap.** Maksimum 5 panel per putaran: tulis, `tools/produksi.sh gallery <slug>`, lihat montase, perbaiki, baru lanjut. Jangan menulis seluruh film lalu merender sekali.
+6. **Pemeriksaan otomatis wajib:** `tools/produksi.sh lint <slug>` (ESLint: `no-undef`, redeklarasi, `Math.random`; dipasang di luar repo) dijalankan otomatis oleh `sheet` dan `final`; `sheet` gagal bila render mencetak `shot error`. Satu helper disalin utuh dari proyek lama (bukan diketik ulang sebagian) dan diimpor dari library, bukan disalin per proyek bila sudah ada di `studio/library/`.
+7. **Waktu tampil bukan bug.** Panel kosong di still sering berarti animasi belum dimulai (`at` belum tercapai); cek dulu waktu still sebelum mengubah kode.
+8. Setelah bug ditemukan: perbaiki di library/struktur supaya kelas bug itu hilang di semua panel dan film berikutnya, lalu tambahkan aturan di sini.

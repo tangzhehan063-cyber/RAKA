@@ -1,0 +1,26 @@
+# id	start	end	set	transisi	sfx	amb	line | scene
+@title Lomba Sabar (komik bergerak)
+@music 0-44.2 calm 0.2; 45.4-64.2 mystery 0.2; 66.4-83.6 hopeful 0.3
+s01	0.0	4.0	komik	cut	-	city -30	panel komik webtoon menggulir | halaman komik bergerak
+s02	4.0	6.7	komik	cut	-	city -30	panel komik webtoon menggulir | halaman komik bergerak
+s03	6.7	9.8	komik	cut	-	city -30	panel komik webtoon menggulir | halaman komik bergerak
+s04	9.8	14.4	komik	cut	-	city -30	panel komik webtoon menggulir | halaman komik bergerak
+s05	14.4	19.0	komik	cut	-	city -30	panel komik webtoon menggulir | halaman komik bergerak
+s06	19.0	21.4	komik	cut	-	city -30	panel komik webtoon menggulir | halaman komik bergerak
+s07	21.4	23.8	komik	cut	-	city -30	panel komik webtoon menggulir | halaman komik bergerak
+s08	23.8	28.4	komik	cut	-	city -30	panel komik webtoon menggulir | halaman komik bergerak
+s09	28.4	31.7	komik	cut	-	city -30	panel komik webtoon menggulir | halaman komik bergerak
+s10	31.7	35.1	komik	cut	-	city -30	panel komik webtoon menggulir | halaman komik bergerak
+s11	35.1	37.7	komik	cut	-	city -30	panel komik webtoon menggulir | halaman komik bergerak
+s12	37.7	45.1	komik	cut	-	city -30	panel komik webtoon menggulir | halaman komik bergerak
+s13	45.1	46.5	komik	cut	-	roomtone -30	panel komik webtoon menggulir | halaman komik bergerak
+s14	46.5	48.0	komik	cut	-	roomtone -30	panel komik webtoon menggulir | halaman komik bergerak
+s15	48.0	51.2	komik	cut	-	roomtone -30	panel komik webtoon menggulir | halaman komik bergerak
+s16	51.2	54.5	komik	cut	-	roomtone -30	panel komik webtoon menggulir | halaman komik bergerak
+s17	54.5	57.7	komik	cut	-	roomtone -30	panel komik webtoon menggulir | halaman komik bergerak
+s18	57.7	63.3	komik	cut	-	roomtone -30	panel komik webtoon menggulir | halaman komik bergerak
+s19	63.3	66.2	komik	cut	-	roomtone -30	panel komik webtoon menggulir | halaman komik bergerak
+s20	66.2	69.1	komik	cut	-	roomtone -30	panel komik webtoon menggulir | halaman komik bergerak
+s21	69.1	74.3	komik	cut	-	roomtone -30	panel komik webtoon menggulir | halaman komik bergerak
+s22	74.3	79.7	komik	cut	-	city -30	panel komik webtoon menggulir | halaman komik bergerak
+s23	79.7	83.65	komik	cut	-	city -30	panel komik webtoon menggulir | halaman komik bergerak

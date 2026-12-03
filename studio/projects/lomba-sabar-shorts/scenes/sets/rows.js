@@ -1,0 +1,27 @@
+// rows.js: tata letak strip Lomba Sabar (data murni, tanpa impor; dibaca juga oleh tools/sound-cues di luar browser).
+// Waktu `at` = detik global dari timeline VO. Lihat story/motion.md untuk alasan tiap efek.
+export const ROWS = [
+  { panels: [{ id: 'p1', at: 0.2, w: 960, h: 910, zoom: 0.05 }] },
+  { panels: [{ id: 'p2', at: 4.3, w: 468, h: 670 }, { id: 'p3', at: 5.5, w: 468, h: 670, zoom: 0.08 }], dur: 0.7 },
+  { panels: [{ id: 'p4', at: 7.0, w: 960, h: 670 }], shake: 6 },
+  { panels: [{ id: 'p5', at: 10.1, w: 468, h: 620, zoom: 0.1 }, { id: 'p6', at: 11.5, w: 468, h: 620, zoom: 0.1 }], dur: 0.6 },
+  { panels: [{ id: 'p7', at: 14.7, w: 468, h: 670 }, { id: 'p8', at: 17.1, w: 468, h: 670 }], dur: 0.5 },
+  { panels: [{ id: 'p9', at: 19.3, w: 960, h: 670 }], dur: 0.4, shake: 8 },
+  { panels: [{ id: 'p10', at: 21.7, w: 960, h: 840 }], dur: 0.3, shake: 16, flash: true },
+  { panels: [{ id: 'p11', at: 24.1, w: 468, h: 620 }, { id: 'p12', at: 26.4, w: 468, h: 620 }], dur: 0.4, shake: 6 },
+  { panels: [{ id: 'p13', at: 28.7, w: 960, h: 670, zoom: -0.06 }], dur: 1.2 },
+  { panels: [{ id: 'p14', at: 32.0, w: 468, h: 620 }, { id: 'p15', at: 33.7, w: 468, h: 620 }], dur: 0.7 },
+  { panels: [{ id: 'p16', at: 35.4, w: 468, h: 620 }, { id: 'p17', at: 36.6, w: 468, h: 620 }], dur: 0.5 },
+  { panels: [{ id: 'p18', at: 38.0, w: 960, h: 940, zoom: 0.06 }], dur: 1.0 },
+  { panels: [{ id: 'p19', at: 45.4, w: 960, h: 670 }], dur: 0.25, shake: 12, flash: true },
+  { panels: [{ id: 'p20', at: 46.8, w: 960, h: 620 }], dur: 0.5, shake: 5 },
+  { panels: [{ id: 'p21', at: 48.3, w: 468, h: 620 }, { id: 'p22', at: 49.9, w: 468, h: 620 }], dur: 0.5 },
+  { panels: [{ id: 'p23', at: 51.5, w: 960, h: 770, zoom: 0.05 }], dur: 0.8 },
+  { panels: [{ id: 'p24', at: 54.8, w: 960, h: 670 }], dur: 0.8 },
+  { panels: [{ id: 'p25', at: 58.0, w: 468, h: 650, zoom: 0.12 }, { id: 'p26', at: 61.3, w: 468, h: 650, zoom: 0.16 }], dur: 0.9 },
+  { panels: [{ id: 'p27', at: 63.6, w: 960, h: 1180, zoom: 0.04 }], dur: 0.9, peek: { off: 720, until: 64.55 }, fxAt: 64.55, shake: 16, flash: true },
+  { panels: [{ id: 'p28', at: 66.5, w: 960, h: 620 }], dur: 0.35 },
+  { panels: [{ id: 'p29', at: 69.4, w: 468, h: 650, zoom: 0.08 }, { id: 'p30', at: 72.0, w: 468, h: 650, zoom: 0.08 }], dur: 0.6, shake: 7 },
+  { panels: [{ id: 'p31', at: 74.6, w: 960, h: 840, zoom: 0.05 }], dur: 1.0 },
+  { panels: [{ id: 'p32', at: 80.0, w: 960, h: 960, zoom: -0.05 }], dur: 1.0 },
+];

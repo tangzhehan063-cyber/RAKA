@@ -1,0 +1,26 @@
+# id	start	end	set	transisi	sfx	amb	line | scene
+@title Kucing yang Sudah Pulang (komik bergerak)
+@music 0-33 calm 0.2; 33-44.5 sad 0.2; 45.4-79.6 hopeful 0.28
+s01	0.0	3.6	komik	cut	0.2 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s02	3.6	6.5	komik	cut	0.2 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s03	6.5	10.8	komik	cut	0.2 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s04	10.8	17.4	komik	cut	0.4 pop -16; 1.2 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s05	17.4	20.7	komik	cut	0.8 footstep -18; 1.2 footstep -18	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s06	20.7	23.5	komik	cut	0.3 swish -18	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s07	23.5	25.2	komik	cut	0.5 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s08	25.2	27.8	komik	cut	0.2 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s09	27.8	31.0	komik	cut	0.4 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s10	31.0	32.6	komik	cut	0.6 blip -18	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s11	32.6	34.4	komik	cut	0.2 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s12	34.4	41.6	komik	cut	0.2 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s13	41.6	45.1	komik	cut	0.3 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s14	45.1	47.2	komik	cut	0.6 shimmer -16	roomtone -30	panel komik webtoon menggulir | halaman komik bergerak
+s15	47.2	48.5	komik	cut	0.5 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s16	48.5	51.0	komik	cut	0.2 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s17	51.0	55.0	komik	cut	0.2 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s18	55.0	57.2	komik	cut	0.3 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s19	57.2	60.1	komik	cut	0.3 swish -18	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s20	60.1	62.3	komik	cut	0.2 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s21	62.3	71.3	komik	cut	0.5 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s22	71.3	75.1	komik	cut	0.2 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
+s23	75.1	79.63	komik	cut	0.2 pop -16	city -28	panel komik webtoon menggulir | halaman komik bergerak
